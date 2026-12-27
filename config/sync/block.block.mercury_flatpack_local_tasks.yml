@@ -1,0 +1,22 @@
+uuid: 28c2b78c-e8b7-4b6c-9735-de3009a97b20
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_flatpack
+_core:
+  default_config_hash: T0wbI6qVdThbbIqXDZFg_1VZ3_ittXBdEoUH7d7ux_E
+id: mercury_flatpack_local_tasks
+theme: mercury_flatpack
+region: content
+weight: -20
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {}

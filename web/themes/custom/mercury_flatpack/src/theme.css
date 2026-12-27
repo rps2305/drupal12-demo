@@ -1,0 +1,56 @@
+/* Flatpack: a Nordic furniture showroom. Birch paper, charcoal and sage,
+   a geometric sans throughout. Rounded corners like sanded plywood, soft
+   shadows. Light scheme. */
+:root, .dark {
+  --background: #f7f4ee;
+  --foreground: #1c1c1a;
+  --card: #ffffff;
+  --card-foreground: #1c1c1a;
+  --primary: #1c1c1a;
+  --primary-foreground: #f7f4ee;
+  --secondary: #e6d8bf;
+  --secondary-foreground: #1c1c1a;
+  --muted: #ece6da;
+  --muted-foreground: #4f4c45;
+  --accent: #bccbb6;
+  --accent-foreground: #1c1c1a;
+  --destructive: #a4372a;
+  --destructive-foreground: #ffffff;
+  --border: #ddd5c7;
+  --input: #ddd5c7;
+  /* Mercury draws the focus ring at 50% opacity: charcoal reaches 3:1 on
+     the birch page, white cards, plywood and sage. */
+  --ring: #1c1c1a;
+  --font-sans: "Flatpack Display", "Futura", "Avenir Next", "Helvetica Neue", sans-serif;
+  --font-body: "Flatpack Text", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0 1px 2px rgb(28 28 26 / 0.05);
+  --shadow-xs: 0 1px 2px rgb(28 28 26 / 0.06);
+  --shadow-sm: 0 1px 3px rgb(28 28 26 / 0.07);
+  --shadow: 0 2px 6px rgb(28 28 26 / 0.07);
+  --shadow-md: 0 4px 12px rgb(28 28 26 / 0.07);
+  --shadow-lg: 0 2px 4px rgb(28 28 26 / 0.05), 0 12px 28px rgb(28 28 26 / 0.07);
+  --shadow-xl: 0 16px 36px rgb(28 28 26 / 0.08);
+  --shadow-2xl: 0 24px 48px rgb(28 28 26 / 0.1);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

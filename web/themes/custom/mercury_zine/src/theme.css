@@ -1,0 +1,60 @@
+/* Zine: a photocopied, stapled brutalist zine. Paper, black ink, fluoro
+   yellow and riso pink, Times headings over a typewriter-mono body. Square
+   corners and hard black shadows. Light scheme. */
+:root, .dark {
+  --background: #f3f0e8;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --primary: #000000;
+  --primary-foreground: #fff200;
+  --secondary: #fff200;
+  --secondary-foreground: #000000;
+  /* Mercury draws the blockquote's quote mark and hover fills in --muted: a
+     lighter pink keeps the mark tone-on-tone on the pink band. */
+  --muted: #ff9ccb;
+  --muted-foreground: #303030;
+  --accent: #ff4f9a;
+  --accent-foreground: #000000;
+  --destructive: #ff4f9a;
+  --destructive-foreground: #000000;
+  --border: #000000;
+  --input: #000000;
+  /* Mercury draws the focus ring at 50% opacity: black reaches 3:1 on the
+     paper, yellow, pink and white. */
+  --ring: #000000;
+  --font-sans: "Zine Display", "Times New Roman", Times, serif;
+  --font-body: "Zine Text", "Courier New", Courier, monospace;
+  --font-serif: "Zine Display", "Times New Roman", serif;
+  --font-mono: "Zine Text", "Courier New", monospace;
+  /* Negative on purpose: Mercury adds a few pixels to some corners, and a
+     negative radius keeps every corner square. */
+  --radius: -0.25rem;
+  --shadow-2xs: 2px 2px 0 #000000;
+  --shadow-xs: 3px 3px 0 #000000;
+  --shadow-sm: 4px 4px 0 #000000;
+  --shadow: 5px 5px 0 #000000;
+  --shadow-md: 6px 6px 0 #000000;
+  --shadow-lg: 8px 8px 0 #000000;
+  --shadow-xl: 10px 10px 0 #000000;
+  --shadow-2xl: 12px 12px 0 #000000;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

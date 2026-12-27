@@ -1,0 +1,12 @@
+/* Deliberately neutral: the selector must read the same over all styles. */
+.d12-switcher { position: fixed; right: 1rem; bottom: 1rem; z-index: 1000; font: 14px/1.4 system-ui, sans-serif; color: #111; }
+.d12-switcher summary { cursor: pointer; list-style: none; background: #fff; border: 1px solid #555; border-radius: 999px; padding: .6rem 1rem; box-shadow: 0 4px 16px rgb(0 0 0 / .25); }
+.d12-switcher__panel { position: absolute; right: 0; bottom: calc(100% + .5rem); width: min(18rem, calc(100vw - 2rem)); max-height: 70vh; overflow: auto; background: #fff; border: 1px solid #555; border-radius: 12px; padding: .75rem; box-shadow: 0 8px 32px rgb(0 0 0 / .3); }
+.d12-switcher ul { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+.d12-switcher a { color: #111; }
+.d12-switcher li a { display: flex; align-items: center; gap: .4rem; padding: .5rem; border-radius: 6px; text-decoration: none; }
+.d12-switcher li a:hover, .d12-switcher li a[aria-current] { background: #ececec; font-weight: 600; }
+.d12-switcher__dot { width: .8rem; height: .8rem; border-radius: 50%; border: 1px solid #555; }
+.d12-switcher p { margin: .75rem 0 0; text-align: center; }
+.d12-switcher :focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+@media print { .d12-switcher { display: none; } }

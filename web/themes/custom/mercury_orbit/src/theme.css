@@ -1,0 +1,55 @@
+/* Orbit: a space agency mission page with a lot of space. Deep black with
+   signal blue and ice blue, thin wide headings over a neutral sans, and
+   wide margins between sections. Medium corners, no shadows. Dark scheme. */
+:root, .dark {
+  --background: #03050b;
+  --foreground: #e8eefb;
+  --card: #0a1122;
+  --card-foreground: #e8eefb;
+  --primary: #4d9fff;
+  --primary-foreground: #03050b;
+  --secondary: #0f1d45;
+  --secondary-foreground: #e8eefb;
+  --muted: #0a1122;
+  --muted-foreground: #a9b8d8;
+  --accent: #c4e1ff;
+  --accent-foreground: #03050b;
+  --destructive: #ff6b5e;
+  --destructive-foreground: #03050b;
+  --border: #1b2742;
+  --input: #1b2742;
+  /* Mercury draws the focus ring at 50% opacity: white reaches 3:1 on the
+     black page, the cards and deep-blue bands. */
+  --ring: #ffffff;
+  --font-sans: "Orbit Display", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Orbit Text", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: none; --shadow-xs: none; --shadow-sm: none; --shadow: none;
+  --shadow-md: none; --shadow-lg: none; --shadow-xl: none; --shadow-2xl: none;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* On phones, the largest headings step down so long words fit the screen. */
+@media (max-width: 29.99rem) {
+  :root { --text-6xl: 3rem; }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

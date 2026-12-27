@@ -1,0 +1,19 @@
+uuid: e492af0a-1e31-4292-aa73-ba4443db80f6
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - navigation
+    - node
+    - system
+id: demo_user
+label: 'Demo User'
+weight: 4
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access content overview'
+  - 'access navigation'
+  - 'view media'
+  - 'view the administration theme'

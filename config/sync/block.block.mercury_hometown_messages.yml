@@ -1,0 +1,22 @@
+uuid: f1f52171-3b98-4ba2-9d30-d11f5e36b861
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_hometown
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_hometown_messages
+theme: mercury_hometown
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

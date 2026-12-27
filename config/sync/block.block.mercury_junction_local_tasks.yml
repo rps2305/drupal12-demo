@@ -1,0 +1,22 @@
+uuid: 1f5f37b8-cb89-4f4f-9175-32a51ea1fef6
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_junction
+_core:
+  default_config_hash: T0wbI6qVdThbbIqXDZFg_1VZ3_ittXBdEoUH7d7ux_E
+id: mercury_junction_local_tasks
+theme: mercury_junction
+region: content
+weight: -20
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {}

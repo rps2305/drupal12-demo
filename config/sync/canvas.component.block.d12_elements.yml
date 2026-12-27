@@ -1,0 +1,22 @@
+uuid: 221f6d16-ce65-45fb-b4b7-c8e0c10e7e6b
+langcode: en
+status: true
+dependencies:
+  module:
+    - drupal12_theme_showcase
+active_version: 79d6fcef7512637c
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: d12_elements
+        label: 'Core elements showcase'
+        label_display: '0'
+        provider: drupal12_theme_showcase
+    fallback_metadata:
+      slot_definitions: null
+label: 'Core elements showcase'
+id: block.d12_elements
+provider: drupal12_theme_showcase
+source: block
+source_local_id: d12_elements

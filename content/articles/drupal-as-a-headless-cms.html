@@ -1,0 +1,29 @@
+---
+title: Drupal as a Headless CMS
+summary: Use Drupal to manage content and permissions while another application renders it.
+category: Development
+tags: [Headless, API, Architecture]
+image: junction-tracks
+date: 2026-12-19
+related: [drupal-jsonapi-explained, building-modern-websites-with-drupal]
+---
+<h2>What headless means</h2>
+<p>In a traditional Drupal site, Drupal stores content and renders the pages. In a headless or decoupled setup, Drupal stores content and exposes it through an API. A separate front end, perhaps a JavaScript application or a mobile app, decides how it looks.</p>
+<h2>When it is a good fit</h2>
+<p>Headless makes sense when the same content feeds several products, when a front-end team already works in a particular framework, or when the interface behaves more like an application than a set of pages. It is rarely the right choice just because it sounds modern.</p>
+<h2>What you give up</h2>
+<p>Drupal renders previews, menus, forms, access rules and caching for you. In a decoupled build, the front end must handle much of that again. Editors may lose an accurate preview, and there are two applications to deploy, secure and upgrade. A visual builder such as Canvas is most direct when Drupal renders the result.</p>
+<h2>What Drupal offers</h2>
+<p>JSON:API is included in core and publishes content entities in a standard format, respecting Drupal permissions. REST resources are available for custom endpoints. Contributed projects add GraphQL and token-based authentication. See <a href="/articles/drupal-jsonapi-explained">Drupal JSON:API explained</a>.</p>
+<h2>A middle way</h2>
+<p>Progressive decoupling keeps Drupal rendering the site and adds interactive parts where they earn their place. With HTMX available natively in Drupal 12, many interactions no longer need a separate client-side application.</p>
+<h2>Questions to answer first</h2>
+<ul>
+<li>Who will maintain the front end in three years?</li>
+<li>How will editors preview unpublished content?</li>
+<li>Where do redirects, search and sitemaps live?</li>
+<li>How are caches invalidated when content changes?</li>
+</ul>
+<h2>An example scenario</h2>
+<p>Picture an organisation that publishes opening hours, news and events. The website, a kiosk screen in the lobby and a mobile app all need them. Keeping three copies would guarantee that one is wrong. Drupal can hold the content once, apply the publishing workflow and serve the kiosk and app through its API, while still rendering the public website itself.</p><p>That hybrid arrangement is often the practical answer. You pay the cost of a separate front end only where it buys something. Start with one consumer, document the fields it relies on and add automated checks for those fields, so that a harmless looking change to the content model does not silently break a screen that nobody in the office looks at.</p>
+<p>If those answers are clear, headless Drupal is a capable content hub. If they are not, the integrated site is usually cheaper to run.</p>

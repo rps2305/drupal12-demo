@@ -1,0 +1,36 @@
+/**
+ * Flatpack fonts: Poppins (SIL OFL) for headings and body text. Put the font
+ * files in fonts/flatpack/ in the fonts folder of this theme.
+ *
+ * Mercury draws headings at weight 600 and buttons at 500. "Flatpack Display"
+ * maps every weight to the medium file, so headings are medium and never
+ * faux-bolded.
+ */
+@font-face {
+  font-family: "Flatpack Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/flatpack/Poppins-Medium.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Flatpack Text";
+  font-style: normal;
+  font-weight: 100 450;
+  font-display: swap;
+  src: url(../fonts/flatpack/Poppins-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Flatpack Text";
+  font-style: normal;
+  font-weight: 451 900;
+  font-display: swap;
+  src: url(../fonts/flatpack/Poppins-Medium.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Flatpack Text";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/flatpack/Poppins-Italic.ttf) format("truetype");
+}

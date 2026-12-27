@@ -1,0 +1,36 @@
+/**
+ * Plinth fonts: Liberation Sans (SIL OFL), a free Helvetica-style grotesk. Put
+ * the font files in fonts/plinth/ in the fonts folder of this theme.
+ *
+ * Mercury draws headings at weight 600, buttons at 500 and navigation at 400.
+ * "Plinth Display" maps every weight to the bold cut, so headings, buttons and
+ * badges come out bold without changing any component.
+ */
+@font-face {
+  font-family: "Plinth Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/plinth/LiberationSans-Bold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Plinth Text";
+  font-style: normal;
+  font-weight: 100 500;
+  font-display: swap;
+  src: url(../fonts/plinth/LiberationSans-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Plinth Text";
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url(../fonts/plinth/LiberationSans-Bold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Plinth Text";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/plinth/LiberationSans-Italic.ttf) format("truetype");
+}

@@ -1,0 +1,13 @@
+mercury_junction.settings:
+  type: theme_settings
+  label: "MercuryJunction settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_junction\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

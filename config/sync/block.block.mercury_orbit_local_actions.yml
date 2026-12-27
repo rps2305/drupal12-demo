@@ -1,0 +1,20 @@
+uuid: ef79a2df-17d4-4db9-ba48-ae5c8cdda489
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_orbit
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_orbit_local_actions
+theme: mercury_orbit
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

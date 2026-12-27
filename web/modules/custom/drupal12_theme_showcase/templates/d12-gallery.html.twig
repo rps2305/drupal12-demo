@@ -1,0 +1,23 @@
+<ul class="d12-gallery">
+  {% for style in styles %}
+    <li class="d12-card{% if style.id == active %} is-active{% endif %}">
+      <img src="{{ style.image }}" alt="Screenshot of the {{ style.name }} style" loading="lazy" width="640" height="400">
+      <div class="d12-card__body">
+        <h3>{{ style.name }}{% if style.id == active %} <span class="d12-card__badge">Active</span>{% endif %}</h3>
+        <p>{{ style.description }} · {{ style.scheme|capitalize }} scheme</p>
+        <ul class="d12-card__palette" aria-label="Color palette">
+          {% for name, color in style.colors %}<li style="background: {{ color }}" title="{{ name }}: {{ color }}"><span class="visually-hidden">{{ name }} {{ color }}</span></li>{% endfor %}
+        </ul>
+        {% if detailed %}
+          {% for font in style.fonts %}
+            <p class="d12-card__font" style="font-family: '{{ font.family }}', sans-serif"><span>Aa Bb Cc 123</span> {{ font.family }} <small>({{ font.used_for }})</small></p>
+          {% endfor %}
+        {% endif %}
+        <p class="d12-card__actions">
+          <a class="d12-button" href="{{ style.preview }}" rel="nofollow">Preview<span class="visually-hidden"> {{ style.name }}</span></a>
+          <a href="{{ style.compare }}" rel="nofollow">Compare<span class="visually-hidden"> {{ style.name }}</span></a>
+        </p>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

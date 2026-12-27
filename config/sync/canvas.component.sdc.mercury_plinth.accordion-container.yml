@@ -1,0 +1,21 @@
+uuid: dcb33a9c-a47e-476b-95fa-9d1d4922024f
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_plinth
+active_version: 6d6367123c15a82a
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions: {}
+    fallback_metadata:
+      slot_definitions:
+        accordion_content:
+          title: 'Accordion content'
+          description: 'Only one of collapsible sections added can be open at a time.'
+label: 'Accordion container'
+id: sdc.mercury_plinth.accordion-container
+provider: mercury_plinth
+source: sdc
+source_local_id: 'mercury_plinth:accordion-container'

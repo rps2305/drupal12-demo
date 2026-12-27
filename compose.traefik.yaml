@@ -1,0 +1,18 @@
+# Attach to an existing Traefik. LAN/VPN only unless ALLOWED_RANGES is widened.
+services:
+  drupal:
+    networks: [internal, proxy]
+    labels:
+      com.centurylinklabs.watchtower.enable: "false"
+      traefik.enable: "true"
+      traefik.docker.network: traefik_web
+      traefik.http.routers.drupal12demo.rule: Host(`drupal12.thuis.ronaldpunt.nl`)
+      traefik.http.routers.drupal12demo.entrypoints: websecure
+      traefik.http.routers.drupal12demo.tls.certresolver: le
+      traefik.http.routers.drupal12demo.middlewares: drupal12demo-lan
+      traefik.http.middlewares.drupal12demo-lan.ipallowlist.sourcerange: ${ALLOWED_RANGES:-192.168.178.0/24,100.64.0.0/10}
+      traefik.http.services.drupal12demo.loadbalancer.server.port: "8080"
+networks:
+  proxy:
+    name: traefik_web
+    external: true

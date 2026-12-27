@@ -1,0 +1,21 @@
+uuid: 1a36655f-c766-41b5-bccb-81dddd70d986
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_encore
+active_version: 6d6367123c15a82a
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions: {}
+    fallback_metadata:
+      slot_definitions:
+        accordion_content:
+          title: 'Accordion content'
+          description: 'Only one of collapsible sections added can be open at a time.'
+label: 'Accordion container'
+id: sdc.mercury_encore.accordion-container
+provider: mercury_encore
+source: sdc
+source_local_id: 'mercury_encore:accordion-container'

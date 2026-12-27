@@ -1,0 +1,30 @@
+---
+title: Running Drupal in Docker
+summary: A small production stack with an immutable application image, a private database and persistent files.
+category: Operations
+tags: [Docker, Deployment, Operations]
+image: junction-platform
+date: 2026-12-25
+related: [local-drupal-development-with-ddev, drupal-security-best-practices]
+---
+<h2>Separate code from state</h2>
+<p>The application image holds Drupal core, modules, themes and configuration files. It can be rebuilt at any time. State lives elsewhere: the database, public files and private files each get a persistent volume. Upgrading means building a new image and replacing the container.</p>
+<h2>A modest set of services</h2>
+<p>This demo runs three: a web container with Apache and PHP, a cron container from the same image and MariaDB. A cache server such as Redis can help busy sites, but a demonstration site does not need one.</p>
+<h2>Build in stages</h2>
+<p>A first stage installs Composer dependencies without development packages. The final stage copies the result into an official PHP image with the required extensions. The web process runs as an unprivileged user on a high port.</p>
+<h2>Secrets and settings</h2>
+<p>Database passwords and the hash salt come from environment variables kept in a file outside Git. Settings read them at run time, so the same image works in several places. Trusted host patterns stop requests with unexpected host names, and reverse proxy settings name exactly which network may send forwarding headers.</p>
+<h2>The reverse proxy</h2>
+<p>If the host already runs a proxy that terminates TLS, join its network and add routing labels rather than installing a second one. The database stays on an internal network with no published port.</p>
+<h2>Health and backups</h2>
+<p>Health checks tell Docker whether the web server answers and the database accepts connections. Backups must include the database and both file volumes, carry checksums and be restored in an isolated project now and then. A backup that has never been restored is a hope.</p>
+<h2>Updates</h2>
+<ul>
+<li>Pin image versions and update them deliberately.</li>
+<li>Run database updates and configuration import after each deployment.</li>
+<li>Keep the previous image so you can roll back code.</li>
+</ul>
+<h2>Trying a release safely</h2>
+<p>Before changing the running site, start the new image as a second Compose project with its own volumes, restore a recent backup into it and run the update commands. Click through the main pages and read the logs. Only then repeat the steps on the live project.</p><p>This rehearsal costs a few minutes and a little disk space. It catches a missing PHP extension, a configuration import that fails or a module that needs attention, at a moment when nobody is waiting. Remove the rehearsal project afterwards, taking care to name it explicitly so that you never remove the volumes of the live one by mistake.</p>
+<p>Read the <a href="https://docs.docker.com/compose/">Docker Compose documentation</a> and our <a href="/articles/drupal-security-best-practices">security checklist</a>.</p>

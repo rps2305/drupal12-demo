@@ -1,0 +1,20 @@
+uuid: 0e3ca5ae-4641-4510-8818-b03d73b39031
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_zine
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: mercury_zine_page_title
+theme: mercury_zine
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {}

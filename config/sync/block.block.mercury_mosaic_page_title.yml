@@ -1,0 +1,20 @@
+uuid: 57d18978-3780-41d1-9737-a99dff7b2d29
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_mosaic
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: mercury_mosaic_page_title
+theme: mercury_mosaic
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {}

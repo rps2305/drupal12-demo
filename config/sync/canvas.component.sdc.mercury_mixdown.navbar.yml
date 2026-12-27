@@ -1,0 +1,38 @@
+uuid: c6d4b14d-69f4-41e0-aa22-39445d32d165
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+  theme:
+    - mercury_mixdown
+active_version: 3149f199d66bbc29
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        menu_align:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {}
+          field_widget: options_select
+          default_value:
+            -
+              value: center
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {}
+    fallback_metadata:
+      slot_definitions:
+        logo:
+          title: 'Site logo'
+        navigation:
+          title: 'Navigation menu'
+        links:
+          title: CTAs
+label: Navbar
+id: sdc.mercury_mixdown.navbar
+provider: mercury_mixdown
+source: sdc
+source_local_id: 'mercury_mixdown:navbar'

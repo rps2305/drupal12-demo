@@ -1,0 +1,10 @@
+block.settings.d12_style_gallery:
+  type: block_settings
+  label: 'Style gallery block'
+  constraints:
+    FullyValidatable: ~
+block.settings.d12_elements:
+  type: block_settings
+  label: 'Core elements block'
+  constraints:
+    FullyValidatable: ~

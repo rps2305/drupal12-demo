@@ -1,0 +1,14 @@
+drupal12_theme_showcase.showcase:
+  path: '/theme-showcase'
+  defaults:
+    _controller: 'Drupal\drupal12_theme_showcase\Controller\ShowcaseController::showcase'
+    _title: 'Theme Showcase'
+  requirements:
+    _permission: 'access content'
+drupal12_theme_showcase.compare:
+  path: '/theme-showcase/compare'
+  defaults:
+    _controller: 'Drupal\drupal12_theme_showcase\Controller\ShowcaseController::compare'
+    _title: 'Compare two styles'
+  requirements:
+    _permission: 'access content'

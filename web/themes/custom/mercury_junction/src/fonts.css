@@ -1,0 +1,38 @@
+/**
+ * Junction fonts: Gillius ADF (GPL-2+ with font exception, see
+ * fonts/junction/LICENSE-GilliusADF.txt), a humanist sans in the tradition of
+ * railway signage, for headings and body text. Put the font files in
+ * fonts/junction/ in the fonts folder of this theme.
+ *
+ * Mercury draws headings at weight 600 and buttons at 500. "Junction Display"
+ * maps every weight to the bold file, so headings are bold and never
+ * faux-bolded.
+ */
+@font-face {
+  font-family: "Junction Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/junction/GilliusADF-Bold.otf) format("opentype");
+}
+@font-face {
+  font-family: "Junction Text";
+  font-style: normal;
+  font-weight: 100 500;
+  font-display: swap;
+  src: url(../fonts/junction/GilliusADF-Regular.otf) format("opentype");
+}
+@font-face {
+  font-family: "Junction Text";
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url(../fonts/junction/GilliusADF-Bold.otf) format("opentype");
+}
+@font-face {
+  font-family: "Junction Text";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/junction/GilliusADF-Italic.otf) format("opentype");
+}

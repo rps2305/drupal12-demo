@@ -1,0 +1,30 @@
+---
+title: Drupal and Artificial Intelligence
+summary: Where AI can help a Drupal team today, what is still experimental and which rules to set first.
+category: Digital experiences
+tags: [AI, Editing, Governance]
+image: mixdown-synth-wall
+date: 2026-12-18
+related: [the-future-of-drupal, drupal-as-a-headless-cms]
+---
+<h2>Not part of core</h2>
+<p>Drupal 12 core does not include an AI model or assistant. AI features come from contributed projects, which you choose to install and connect to a provider of your choice. That keeps the decision, the cost and the data flow in your hands.</p>
+<h2>What teams use it for</h2>
+<p>Common uses are drafting summaries, suggesting tags, proposing alternative text for images, translating first versions and helping editors find existing content. The contributed <a href="https://www.drupal.org/project/ai">AI module</a> offers a common layer over several providers. Drupal Canvas also has AI-related submodules; treat those as evolving features and test them before relying on them.</p>
+<h2>Structured content helps</h2>
+<p>Models work better with clear input. Drupal's fields, taxonomies and references already describe what a piece of information is. That structure is useful for retrieval and for checking results, long before any generative feature is switched on.</p>
+<h2>Set rules before tools</h2>
+<ul>
+<li>Decide which content may be sent to an external service, and which never.</li>
+<li>Keep a person responsible for everything that is published.</li>
+<li>Store API keys outside the repository and outside exported configuration.</li>
+<li>Review generated alternative text; a confident wrong description harms readers.</li>
+<li>Log what was generated so mistakes can be traced.</li>
+</ul>
+<h2>Accuracy matters</h2>
+<p>Generated text can state things that are not true. For product facts, legal text and technical instructions, verify against the source. This demo's own claims about Drupal 12 link to published material so you can check them.</p>
+<h2>Start small</h2>
+<p>Pick one repetitive editorial task, measure how long it takes now and compare after a month. If editors spend more time correcting than they saved, stop. If it helps, widen it carefully, and keep the ability to switch it off without breaking the site. Good content workflows do not depend on any one provider.</p>
+<h2>Keep readers in mind</h2>
+<p>Visitors rarely care how a text was produced. They care whether it is correct, readable and useful to them. Measure AI assistance by those outcomes. Spot check published summaries, listen to alternative text with a screen reader and watch for a tone that becomes bland or repetitive across the site.</p><p>Be open where it matters. If an answer on your site is generated at the moment a visitor asks, say so and offer a route to a person. Keep the underlying content authoritative in Drupal, where it has an owner, a history and a review date, so that a tool quoting it has something trustworthy to quote.</p>
+<p>For the wider picture, read <a href="/articles/the-future-of-drupal">the future of Drupal and digital experiences</a>.</p>

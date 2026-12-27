@@ -1,0 +1,50 @@
+/* Encore: an amateur musical theater company. A dark house, velvet red,
+   gold and cream, marquee headings over a warm book serif. Small corners,
+   no shadows. Dark scheme. */
+:root, .dark {
+  --background: #120a0d;
+  --foreground: #f6ebdc;
+  --card: #201317;
+  --card-foreground: #f6ebdc;
+  --primary: #e8b54a;
+  --primary-foreground: #120a0d;
+  --secondary: #6d1423;
+  --secondary-foreground: #f6ebdc;
+  --muted: #201317;
+  --muted-foreground: #cdbba7;
+  --accent: #f3d7a6;
+  --accent-foreground: #120a0d;
+  --destructive: #ff7a6b;
+  --destructive-foreground: #120a0d;
+  --border: #3d2329;
+  --input: #3d2329;
+  /* Mercury draws the focus ring at 50% opacity: cream reaches 3:1 on the
+     dark house, the cards and the velvet bands. */
+  --ring: #f6ebdc;
+  --font-sans: "Encore Display", Impact, "Arial Narrow", sans-serif;
+  --font-body: "Encore Text", Georgia, "Times New Roman", serif;
+  --font-serif: "Encore Text", Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 0.375rem;
+  --shadow-2xs: none; --shadow-xs: none; --shadow-sm: none; --shadow: none;
+  --shadow-md: none; --shadow-lg: none; --shadow-xl: none; --shadow-2xl: none;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

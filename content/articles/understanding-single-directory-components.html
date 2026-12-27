@@ -1,0 +1,29 @@
+---
+title: Understanding Single Directory Components
+summary: Markup, schema, styles and behaviour for one piece of interface, kept together in one folder.
+category: Development
+tags: [SDC, Theming, Components]
+image: flatpack-plywood-boxes
+date: 2026-12-16
+related: [getting-started-with-drupal-canvas, responsive-design-with-drupal]
+---
+<h2>One folder, one component</h2>
+<p>Theme code used to be spread out: a template here, a stylesheet there, a library definition somewhere else. Single Directory Components, part of Drupal core, put everything that belongs to one piece of interface into one folder. A card component typically contains a YAML definition, a Twig template and, when needed, its own CSS and JavaScript.</p>
+<h2>The definition is a contract</h2>
+<p>The YAML file describes properties and slots. Properties are typed values such as a heading, a level or a colour variant, and they are validated with a JSON schema. Slots are open areas that accept other markup or components. Because the contract is explicit, tools can read it. Drupal Canvas uses it to build the editing panel for each component.</p>
+<h2>Libraries load themselves</h2>
+<p>If a component folder contains a stylesheet or script with the matching name, Drupal attaches it when the component is rendered. Pages only load what they use.</p>
+<h2>Using a component from Twig</h2>
+<p>Components are addressed by provider and name, for example <code>mercury:card</code>. A template can include or embed them, passing properties and filling slots. The same component can be used in a theme template, a module's controller output and a Canvas page.</p>
+<h2>Design tokens and components</h2>
+<p>A well-written component avoids hard-coded colours and fonts. It refers to variables that the theme defines. That is exactly why the twelve styles on this site can share components and still look nothing alike. See <a href="/articles/exploring-mercury-styler">the Mercury Styler design system</a>.</p>
+<h2>Practical advice</h2>
+<ul>
+<li>Keep properties few and meaningful; a variant is better than five switches.</li>
+<li>Give every property an example so the component can be previewed.</li>
+<li>Prefer slots for free content and properties for short, structured values.</li>
+<li>Check keyboard behaviour for anything interactive.</li>
+</ul>
+<h2>Where components live</h2>
+<p>A theme or module keeps them in a components directory, one subfolder per component. Drupal discovers them automatically, so there is nothing to register by hand. After adding or renaming one, rebuild the cache with dr cr.</p><p>Themes generated from Mercury carry their own copy of every component, which you may change freely. On this demo we left them unchanged and built the pages from the components of the installed Mercury theme, so that one page definition works under all twelve styles. If you customise a component in your own project, decide which copy your pages refer to and document that choice. Otherwise a change made in the active theme may appear to have no effect, which is a confusing afternoon for whoever comes next.</p>
+<p>The official guide is <a href="https://www.drupal.org/docs/develop/theming-drupal/using-single-directory-components">Using Single Directory Components</a>.</p>

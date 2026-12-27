@@ -1,0 +1,12 @@
+uuid: d61328ac-8fa7-4e5c-891b-0e1963839ea5
+langcode: en
+status: true
+dependencies: {}
+id: feedback
+label: Contact
+recipients:
+  - admin@drupal12.thuis.ronaldpunt.nl
+reply: ''
+weight: 0
+message: null
+redirect: null

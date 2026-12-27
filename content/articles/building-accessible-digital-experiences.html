@@ -1,0 +1,31 @@
+---
+title: Building Accessible Digital Experiences
+summary: Accessibility is a daily practice shared by designers, developers and editors, not a final audit.
+category: Digital experiences
+tags: [Accessibility, WCAG, Editing]
+image: hometown-main-street
+date: 2026-12-21
+related: [responsive-design-with-drupal, managing-digital-media-in-drupal]
+---
+<h2>A shared responsibility</h2>
+<p>An accessible site can be used by people who navigate with a keyboard, a screen reader, voice control, magnification or a switch device, and by anyone on a small screen in bright sunlight. No single role can deliver it alone.</p>
+<h2>The target</h2>
+<p>The Web Content Accessibility Guidelines, WCAG 2.2, level AA, are a widely used target. Drupal core has a long-standing commitment to accessibility and provides semantic markup, labelled forms and required alternative text fields. A theme or an editor can still undo that work.</p>
+<h2>For designers</h2>
+<ul>
+<li>Check contrast for text, controls and focus indicators, in every colour scheme.</li>
+<li>Never rely on colour alone to carry meaning.</li>
+<li>Respect the reduced motion preference.</li>
+<li>Give touch targets enough room.</li>
+</ul>
+<h2>For developers</h2>
+<p>Use real buttons for actions and real links for navigation. Keep a logical focus order. Provide a skip link. Only add ARIA when HTML cannot express what you need, because incorrect ARIA is worse than none.</p>
+<h2>For editors</h2>
+<p>Write headings in order. Make link text meaningful out of context: "read the upgrade guide" rather than "click here". Describe what an image contributes, and leave decorative images with empty alternative text.</p>
+<h2>Test in layers</h2>
+<p>Automated tools such as axe find missing labels and many contrast failures quickly. They cannot judge whether alternative text is helpful or whether a flow makes sense. Add keyboard testing, a screen reader pass and, where possible, feedback from disabled users.</p>
+<h2>Twelve styles, twelve checks</h2>
+<p>A change of theme changes contrast and focus visibility. That is why this demo checks each style separately instead of assuming the default speaks for all of them. Switch styles on the <a href="/components">component library</a> and tab through the page to see the differences.</p>
+<h2>Build it into the routine</h2>
+<p>Accessibility holds up best when it is part of ordinary work. Add keyboard and contrast checks to the definition of done for every component. Run an automated scan on the main page types whenever the theme changes. Give editors a one page guide on headings, links and alternative text, with examples from your own site.</p><p>When you find a problem, fix it in the component rather than on a single page, so every use benefits. Publish a short statement describing what you have tested, what is known not to work and how visitors can report a barrier. An honest list with dates is more useful to people than a claim of full compliance that nobody has verified.</p>
+<p>Start with the <a href="https://www.w3.org/WAI/WCAG22/quickref/">WCAG quick reference</a>.</p>

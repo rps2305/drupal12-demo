@@ -1,0 +1,32 @@
+---
+title: Drupal JSON:API Explained
+summary: How core's JSON:API module exposes content, how to shape requests and how to keep it safe.
+category: Development
+tags: [API, Headless, Security]
+image: mixdown-cables
+date: 2026-12-20
+related: [drupal-as-a-headless-cms, drupal-security-best-practices]
+---
+<h2>An API without writing one</h2>
+<p>JSON:API is a published specification for how clients request and modify resources. Drupal core ships a module that implements it for your content entities. Enable it and every content type, taxonomy and media type has predictable addresses under <code>/jsonapi</code>.</p>
+<p>This demo does not enable it, because nothing here needs it. Leaving unused interfaces off is a sensible default.</p>
+<h2>Reading content</h2>
+<p>A collection of articles lives at <code>/jsonapi/node/article</code>. Query parameters shape the response:</p>
+<ul>
+<li><code>filter</code> narrows results by field values.</li>
+<li><code>sort</code> orders them, with a minus sign for descending.</li>
+<li><code>include</code> returns referenced resources, such as the image of an article, in the same response.</li>
+<li><code>fields</code> limits the attributes that are sent.</li>
+<li><code>page</code> controls pagination.</li>
+</ul>
+<h2>Permissions still apply</h2>
+<p>JSON:API follows Drupal's access system. A visitor cannot read an unpublished article through the API if they could not read it on the site. That is a strength, and also a reason to review field access: everything a role may view can be requested in bulk.</p>
+<h2>Writing content</h2>
+<p>By default the module is configured to be read-only. Allowing writes is a setting, and requests then need authentication and permission. Only enable writing when an integration truly needs it, use a dedicated account with a narrow role and always use HTTPS.</p>
+<h2>Caching and performance</h2>
+<p>Responses carry cache metadata, so Drupal can cache them and invalidate them when content changes. Request only the fields you need and avoid deep include chains, which can become expensive.</p>
+<h2>Versioning your contract</h2>
+<p>Resource names follow your content model. Renaming a field changes the API, so treat clients as users of a public interface and communicate changes. Contributed modules can alias or hide resources when you need more control.</p>
+<h2>An example request</h2>
+<p>To fetch the five newest articles with their featured images, a client sends a GET request to the article collection, sorted by creation date in descending order, with a page limit of five and an include parameter naming the image field. The response lists the articles under data and the related media under included, linked by identifiers. Clients should follow the links in the response for further pages instead of calculating offsets themselves.</p><p>Treat errors as part of the design. A request for something the user may not see returns an error or omits the item and says so in the response. A robust client checks the status code, handles a missing relationship and does not assume that every article has an image.</p>
+<p>The <a href="https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module">JSON:API documentation</a> covers each parameter. For the architectural question, read <a href="/articles/drupal-as-a-headless-cms">Drupal as a headless CMS</a>.</p>

@@ -1,0 +1,52 @@
+/**
+ * Mixdown fonts: Archivo Black (SIL OFL), a heavy, wide grotesk, for headings;
+ * Fira Sans (SIL OFL) for body text. Put the font files in fonts/mixdown/ next
+ * to this file, in the Drupal web root.
+ *
+ * Mercury uses --font-sans for headings and for the menu, buttons, badges and
+ * quotes, so the display face has to stay readable at 14-18px. Archivo Black
+ * has one weight and no italic: declaring it for 100-900 and for italic stops
+ * browsers from faking bold or slanted versions.
+ */
+@font-face {
+  font-family: "Mixdown Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/mixdown/ArchivoBlack-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Mixdown Display";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/mixdown/ArchivoBlack-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Mixdown Text";
+  font-style: normal;
+  font-weight: 100 450;
+  font-display: swap;
+  src: url(../fonts/mixdown/FiraSans-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Mixdown Text";
+  font-style: normal;
+  font-weight: 451 550;
+  font-display: swap;
+  src: url(../fonts/mixdown/FiraSans-Medium.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Mixdown Text";
+  font-style: normal;
+  font-weight: 551 900;
+  font-display: swap;
+  src: url(../fonts/mixdown/FiraSans-SemiBold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Mixdown Text";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/mixdown/FiraSans-Italic.ttf) format("truetype");
+}

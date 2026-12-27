@@ -1,0 +1,11 @@
+uuid: 624c8d44-ed10-48d7-bffc-d059bbc27f24
+langcode: en
+status: true
+dependencies: {}
+name: 'Basic page'
+type: page
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

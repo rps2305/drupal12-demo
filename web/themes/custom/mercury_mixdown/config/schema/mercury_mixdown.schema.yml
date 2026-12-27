@@ -1,0 +1,13 @@
+mercury_mixdown.settings:
+  type: theme_settings
+  label: "MercuryMixdown settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_mixdown\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

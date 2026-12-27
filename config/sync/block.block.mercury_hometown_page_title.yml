@@ -1,0 +1,20 @@
+uuid: 0c4219bc-0ac1-4955-9f4e-d46de904a3cb
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_hometown
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: mercury_hometown_page_title
+theme: mercury_hometown
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {}

@@ -1,0 +1,30 @@
+/**
+ * Hometown fonts: Young Serif (SIL OFL), a heavy old-style serif, for headings,
+ * Gelasio (SIL OFL) for body text. Put the font files in fonts/hometown/ next
+ * to this file, in the Drupal web root.
+ *
+ * Mercury draws headings at weight 600 and buttons at 500. Young Serif has one
+ * weight, which is already heavy. "Hometown Display" maps every weight to it,
+ * so headings are never faux-bolded.
+ */
+@font-face {
+  font-family: "Hometown Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/hometown/YoungSerif-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Hometown Text";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/hometown/Gelasio-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Hometown Text";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/hometown/Gelasio-Italic-Variable.ttf) format("truetype");
+}

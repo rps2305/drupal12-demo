@@ -1,0 +1,22 @@
+uuid: cc32c3d0-6f7d-4eda-b5d0-3a417277d7dc
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_orbit
+_core:
+  default_config_hash: T0wbI6qVdThbbIqXDZFg_1VZ3_ittXBdEoUH7d7ux_E
+id: mercury_orbit_local_tasks
+theme: mercury_orbit
+region: content
+weight: -20
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {}

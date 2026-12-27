@@ -1,0 +1,48 @@
+/* Vitrine: a type-museum look. Deep cabinet green, ivory and brass,
+   parchment labels, serif headings and serif body text. Dark scheme. */
+:root, .dark {
+  --background: #10241c;
+  --foreground: #f2eadb;
+  --card: #173328;
+  --card-foreground: #f2eadb;
+  --primary: #d4b06a;
+  --primary-foreground: #10241c;
+  --secondary: #1b3a2e;
+  --secondary-foreground: #f2eadb;
+  --muted: #142d23;
+  --muted-foreground: #d6cdbb;
+  --accent: #ebe1cb;
+  --accent-foreground: #10241c;
+  --destructive: #e07a5f;
+  --destructive-foreground: #10241c;
+  --border: #355445;
+  --input: #355445;
+  /* Mercury draws the focus ring at 50% opacity: ivory gives 3.8:1 or more on the greens. */
+  --ring: #f2eadb;
+  --font-sans: "Vitrine Display", "Iowan Old Style", Georgia, serif;
+  --font-body: "Vitrine Text", "Iowan Old Style", Georgia, serif;
+  --font-serif: "Vitrine Text", Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 0.125rem;
+  --shadow-2xs: none; --shadow-xs: none; --shadow-sm: none; --shadow: none;
+  --shadow-md: none; --shadow-lg: none; --shadow-xl: none; --shadow-2xl: none;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

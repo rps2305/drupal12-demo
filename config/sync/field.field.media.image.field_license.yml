@@ -1,0 +1,19 @@
+uuid: 7d389659-08e8-49d9-9c91-98024bd54c13
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_license
+    - media.type.image
+id: media.image.field_license
+field_name: field_license
+entity_type: media
+bundle: image
+label: Licence
+description: ''
+required: false
+translatable: true
+default_value: {}
+default_value_callback: ''
+settings: {}
+field_type: string

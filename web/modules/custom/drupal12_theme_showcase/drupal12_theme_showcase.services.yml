@@ -1,0 +1,22 @@
+services:
+  _defaults:
+    autowire: true
+
+  Drupal\drupal12_theme_showcase\StyleRegistry:
+    arguments:
+      $appRoot: '%app.root%'
+
+  # Runs before the admin negotiator has had a say on admin routes; it declines
+  # those itself.
+  Drupal\drupal12_theme_showcase\StyleNegotiator:
+    tags:
+      - { name: theme_negotiator, priority: 10 }
+
+  drupal12_theme_showcase.cookie_middleware:
+    class: Drupal\drupal12_theme_showcase\StackMiddleware\StyleCookie
+    autowire: false
+    tags:
+      # Higher than page_cache (200) so a cached response never carries a cookie.
+      - { name: http_middleware, priority: 250, responder: true }
+  Drupal\drupal12_theme_showcase\GalleryBuilder:
+    public: true

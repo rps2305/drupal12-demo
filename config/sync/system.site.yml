@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: z5BsBzb3kCImKtg0mI-4meZ3rMj0gKf28dYRgN0Adug
+langcode: en
+uuid: 8fa1a999-350e-41b0-9c04-6902ec3e7d86
+name: 'Drupal 12 Demo Site'
+mail: admin@drupal12.thuis.ronaldpunt.nl
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /home
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

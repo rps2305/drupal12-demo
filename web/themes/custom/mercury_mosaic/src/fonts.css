@@ -1,0 +1,30 @@
+/**
+ * Mosaic fonts: Lora (SIL OFL) for headings, Source Sans 3 (SIL OFL) for body
+ * text. Put the font files in fonts/mosaic/ next to this file, in the Drupal
+ * web root.
+ *
+ * Mercury draws headings at weight 600 and buttons at 500. Lora is a variable
+ * font, and a browser clamps the requested weight to the range an @font-face
+ * declares, so declaring "Mosaic Display" as 600 makes every heading semibold.
+ */
+@font-face {
+  font-family: "Mosaic Display";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/mosaic/Lora-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Mosaic Text";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(../fonts/mosaic/SourceSans3-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Mosaic Text";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(../fonts/mosaic/SourceSans3-Italic-Variable.ttf) format("truetype");
+}

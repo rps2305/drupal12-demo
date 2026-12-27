@@ -1,0 +1,15 @@
+<aside class="d12-switcher" aria-label="Style switcher">
+  <details>
+    <summary>Style: <strong>{{ current }}</strong></summary>
+    <div class="d12-switcher__panel">
+      <ul>
+        {% for link in links %}
+          <li><a href="{{ link.url }}" rel="nofollow"{% if link.active %} aria-current="true"{% endif %}>
+            <span class="d12-switcher__dot" style="background: {{ link.color }}" aria-hidden="true"></span>{{ link.name }}{% if link.active %} <span aria-hidden="true">✓</span>{% endif %}
+          </a></li>
+        {% endfor %}
+      </ul>
+      <p><a href="{{ reset }}" rel="nofollow">Default style</a> · <a href="{{ showcase }}">Compare all</a></p>
+    </div>
+  </details>
+</aside>

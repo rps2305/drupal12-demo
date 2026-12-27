@@ -1,0 +1,13 @@
+mercury_encore.settings:
+  type: theme_settings
+  label: "MercuryEncore settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_encore\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

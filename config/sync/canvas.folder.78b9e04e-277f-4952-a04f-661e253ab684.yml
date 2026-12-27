@@ -1,0 +1,13 @@
+uuid: 78b9e04e-277f-4952-a04f-661e253ab684
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.navigation_link
+    - canvas.component.block.navigation_user
+name: Navigation
+configEntityTypeId: component
+weight: 0
+items:
+  - block.navigation_link
+  - block.navigation_user

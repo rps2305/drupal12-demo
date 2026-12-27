@@ -1,0 +1,31 @@
+---
+title: Drupal Security Best Practices
+summary: Updates, least privilege and safe defaults prevent most of the problems a Drupal site will meet.
+category: Operations
+tags: [Security, Permissions, Operations]
+image: vitrine-drawer-wall
+date: 2026-12-25
+related: [running-drupal-in-docker, improving-drupal-performance]
+---
+<h2>Stay current</h2>
+<p>Drupal's security team publishes advisories on a regular schedule. Subscribe to them, apply releases promptly and run <code>composer audit</code> to find known problems in dependencies. Remove modules you no longer use; code that is not there cannot be attacked.</p>
+<h2>Least privilege</h2>
+<p>Give each person their own account and the narrowest role that lets them work. Editors rarely need to install modules or manage users. Permissions that administer users, roles, text formats or configuration are effectively full control and deserve care. This demo has separate administrator, editor, site builder and restricted demo accounts for that reason.</p>
+<h2>Safe settings</h2>
+<ul>
+<li>Configure trusted host patterns.</li>
+<li>Hide error details from visitors.</li>
+<li>Keep settings files read-only and secrets outside Git.</li>
+<li>Store sensitive uploads in the private file system.</li>
+<li>Serve everything over HTTPS with secure cookies.</li>
+</ul>
+<h2>Input and output</h2>
+<p>Use Drupal's form API, which protects against cross-site request forgery, and Twig, which escapes output automatically. Limit text formats so that untrusted users cannot add scripts. Never pass request values into queries or file paths without validation; accept only values from a known list where you can.</p>
+<h2>Public demo accounts</h2>
+<p>A shared account on a public site is a risk even with few permissions. Do not publish its password on the site, review what it can see and reset it regularly. Better still, create temporary one-time login links when someone needs access.</p>
+<h2>Prepare for the bad day</h2>
+<p>Know how to take the site offline, restore a backup and rotate credentials. Keep logs long enough to understand what happened, without recording passwords or tokens.</p>
+<h2>Review on a schedule</h2>
+<p>Once a quarter, list the accounts and their roles and remove what is no longer needed. Check which roles hold restricted permissions. Read the status report and resolve its warnings. Confirm that the latest backup exists, has a valid checksum and can be restored.</p><p>Look at the server too. Database ports should not be reachable from outside, containers should not run as root where it can be avoided and images should be rebuilt to pick up operating system fixes. None of this is complicated. The difficulty is doing it when nothing seems wrong, so put it in a calendar, give it an owner and record what was checked.</p>
+<p>A short written record also helps whoever takes over the site after you, and shows auditors what was done.</p>
+<p>The <a href="https://www.drupal.org/security">Drupal security pages</a> list advisories and the team's policies. Related reading: <a href="/articles/running-drupal-in-docker">running Drupal in Docker</a>.</p>

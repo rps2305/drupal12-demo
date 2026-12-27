@@ -1,0 +1,25 @@
+uuid: cd938bf7-fb36-4a98-89dd-31ce2f9c3c59
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury
+_core:
+  default_config_hash: sG8t_FghbUscJ-GrnQ8zs_vx5YM4bJCfntrK-J5HcAY
+id: mercury_branding
+theme: mercury
+region: header
+weight: 0
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: true
+  use_site_slogan: true
+visibility: {}

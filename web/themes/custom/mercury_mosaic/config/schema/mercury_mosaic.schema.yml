@@ -1,0 +1,13 @@
+mercury_mosaic.settings:
+  type: theme_settings
+  label: "MercuryMosaic settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_mosaic\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

@@ -1,0 +1,30 @@
+uuid: 5ded9e7e-b162-472c-9a71-f39f989d4bf5
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_vitrine
+active_version: '5524813695409257'
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        id:
+          required: true
+          field_type: string
+          field_storage_settings: {}
+          field_instance_settings: {}
+          field_widget: string_textfield
+          default_value:
+            -
+              value: anchor-id
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {}
+    fallback_metadata:
+      slot_definitions: {}
+label: Anchor
+id: sdc.mercury_vitrine.anchor
+provider: mercury_vitrine
+source: sdc
+source_local_id: 'mercury_vitrine:anchor'

@@ -1,0 +1,30 @@
+/**
+ * Meadow fonts: Bitter (SIL OFL) for headings, Open Sans (SIL OFL) for body
+ * text. Put the font files in fonts/meadow/ next to this file, in the Drupal
+ * web root.
+ *
+ * Mercury draws headings at weight 600 and buttons at 500. Bitter is a variable
+ * font, and a browser clamps the requested weight to the range an @font-face
+ * declares, so declaring "Meadow Display" as 600 makes every heading semibold.
+ */
+@font-face {
+  font-family: "Meadow Display";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/meadow/Bitter-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Meadow Text";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url(../fonts/meadow/OpenSans-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Meadow Text";
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url(../fonts/meadow/OpenSans-Italic-Variable.ttf) format("truetype");
+}

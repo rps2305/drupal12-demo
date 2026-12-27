@@ -1,0 +1,26 @@
+uuid: 2270f03c-d47a-4c9b-b5c1-3deb44153722
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.articles
+  module:
+    - views
+active_version: 292453a4e8491da4
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:articles-block_1'
+        label: 'Latest articles'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Latest articles'
+id: block.views_block.articles-block_1
+provider: views
+source: block
+source_local_id: 'views_block:articles-block_1'

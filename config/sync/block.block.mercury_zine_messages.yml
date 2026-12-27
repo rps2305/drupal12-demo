@@ -1,0 +1,22 @@
+uuid: 9731d492-df13-42bf-85d2-c39a5b2287d7
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_zine
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_zine_messages
+theme: mercury_zine
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

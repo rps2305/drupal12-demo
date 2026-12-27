@@ -1,0 +1,20 @@
+uuid: 482d076e-7427-4998-b5dc-c250a336f3c7
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_encore
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_encore_local_actions
+theme: mercury_encore
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

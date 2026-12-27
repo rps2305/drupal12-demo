@@ -1,0 +1,20 @@
+uuid: bc706570-7940-48bb-99aa-04f7edfe0645
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_meadow
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: mercury_meadow_page_title
+theme: mercury_meadow
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {}

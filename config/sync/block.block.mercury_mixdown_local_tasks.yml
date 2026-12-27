@@ -1,0 +1,22 @@
+uuid: f3d263be-7927-4f0d-b4d2-5810b4a503b5
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_mixdown
+_core:
+  default_config_hash: T0wbI6qVdThbbIqXDZFg_1VZ3_ittXBdEoUH7d7ux_E
+id: mercury_mixdown_local_tasks
+theme: mercury_mixdown
+region: content
+weight: -20
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {}

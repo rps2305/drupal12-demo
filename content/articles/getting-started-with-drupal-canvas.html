@@ -1,0 +1,31 @@
+---
+title: Getting Started with Drupal Canvas
+summary: Build landing pages visually by placing components, filling in their properties and publishing.
+category: Design systems
+tags: [Drupal Canvas, Editing, Components]
+image: tangram-wood-blocks
+date: 2026-12-13
+related: [understanding-single-directory-components, exploring-mercury-styler]
+---
+<h2>What Canvas is</h2>
+<p>Drupal Canvas is a visual page builder for Drupal. Instead of filling in a long form and hoping the result looks right, you place components on a page, change their properties in a side panel and see the outcome immediately. It is a contributed module, so you add it to a Drupal 12 site with Composer.</p>
+<h2>The building blocks</h2>
+<p>A Canvas page is a tree of components. Some are structural, such as sections and grids with slots that hold other components. Others display content: headings, text, images, cards, buttons. Drupal blocks can be placed too, which is how menus, site branding and listings of recent articles end up on a page.</p>
+<p>Components come from themes and modules. On this site they come from Mercury, which provides two dozen of them. Because they are ordinary <a href="/articles/understanding-single-directory-components">Single Directory Components</a>, developers can add their own.</p>
+<h2>A first landing page</h2>
+<ul>
+<li>Sign in with an account that may edit Canvas pages and open the editor.</li>
+<li>Create a page and add a section.</li>
+<li>Place a heading and a text component in the section's main slot.</li>
+<li>Add a button that links to the next step for your visitor.</li>
+<li>Preview on narrow and wide screens, then publish your changes.</li>
+</ul>
+<h2>Page layouts</h2>
+<p>Headers and footers should not be copied into every page. Canvas page variants describe the frame around the content once. This demo has two: a standard layout with breadcrumbs and a page title, and a landing layout for pages that bring their own hero.</p>
+<h2>One page, twelve looks</h2>
+<p>The pages here are built from a single shared component library, while the active theme supplies colours, fonts and corner radius. That means an editor changes a sentence once and all twelve styles show it. Compare them on the <a href="/theme-showcase">Theme Showcase</a>.</p>
+<h2>Good habits</h2>
+<p>Keep pages shallow, reuse the same component for the same purpose and write headings in order. Visual freedom makes it easy to choose a heading for its size rather than its level, which hurts people who navigate with a screen reader. See <a href="/articles/building-accessible-digital-experiences">building accessible digital experiences</a>.</p>
+<h2>Publishing with care</h2>
+<p>Canvas keeps your edits as a draft until you publish them, so you can experiment without visitors seeing half finished work. Publishing requires permission, which lets a team separate drafting from release. Before publishing, read the page aloud once, follow every link and check that images have meaningful alternative text.</p>
+<p>The project page at <a href="https://www.drupal.org/project/canvas">drupal.org/project/canvas</a> lists releases and documentation.</p>

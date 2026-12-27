@@ -1,0 +1,87 @@
+uuid: 03cb26bf-533e-448a-8320-d26cdad0fd88
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.mercury.cta
+    - canvas.component.sdc.mercury.hero-billboard
+    - canvas.component.sdc.mercury.hero-side-by-side
+    - canvas.component.sdc.mercury_encore.cta
+    - canvas.component.sdc.mercury_encore.hero-billboard
+    - canvas.component.sdc.mercury_encore.hero-side-by-side
+    - canvas.component.sdc.mercury_flatpack.cta
+    - canvas.component.sdc.mercury_flatpack.hero-billboard
+    - canvas.component.sdc.mercury_flatpack.hero-side-by-side
+    - canvas.component.sdc.mercury_hometown.cta
+    - canvas.component.sdc.mercury_hometown.hero-billboard
+    - canvas.component.sdc.mercury_hometown.hero-side-by-side
+    - canvas.component.sdc.mercury_junction.cta
+    - canvas.component.sdc.mercury_junction.hero-billboard
+    - canvas.component.sdc.mercury_junction.hero-side-by-side
+    - canvas.component.sdc.mercury_meadow.cta
+    - canvas.component.sdc.mercury_meadow.hero-billboard
+    - canvas.component.sdc.mercury_meadow.hero-side-by-side
+    - canvas.component.sdc.mercury_mixdown.cta
+    - canvas.component.sdc.mercury_mixdown.hero-billboard
+    - canvas.component.sdc.mercury_mixdown.hero-side-by-side
+    - canvas.component.sdc.mercury_mosaic.cta
+    - canvas.component.sdc.mercury_mosaic.hero-billboard
+    - canvas.component.sdc.mercury_mosaic.hero-side-by-side
+    - canvas.component.sdc.mercury_orbit.cta
+    - canvas.component.sdc.mercury_orbit.hero-billboard
+    - canvas.component.sdc.mercury_orbit.hero-side-by-side
+    - canvas.component.sdc.mercury_plinth.cta
+    - canvas.component.sdc.mercury_plinth.hero-billboard
+    - canvas.component.sdc.mercury_plinth.hero-side-by-side
+    - canvas.component.sdc.mercury_tangram.cta
+    - canvas.component.sdc.mercury_tangram.hero-billboard
+    - canvas.component.sdc.mercury_tangram.hero-side-by-side
+    - canvas.component.sdc.mercury_vitrine.cta
+    - canvas.component.sdc.mercury_vitrine.hero-billboard
+    - canvas.component.sdc.mercury_vitrine.hero-side-by-side
+    - canvas.component.sdc.mercury_zine.cta
+    - canvas.component.sdc.mercury_zine.hero-billboard
+    - canvas.component.sdc.mercury_zine.hero-side-by-side
+name: Hero
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.mercury.cta
+  - sdc.mercury.hero-billboard
+  - sdc.mercury.hero-side-by-side
+  - sdc.mercury_encore.cta
+  - sdc.mercury_encore.hero-billboard
+  - sdc.mercury_encore.hero-side-by-side
+  - sdc.mercury_flatpack.cta
+  - sdc.mercury_flatpack.hero-billboard
+  - sdc.mercury_flatpack.hero-side-by-side
+  - sdc.mercury_hometown.cta
+  - sdc.mercury_hometown.hero-billboard
+  - sdc.mercury_hometown.hero-side-by-side
+  - sdc.mercury_junction.cta
+  - sdc.mercury_junction.hero-billboard
+  - sdc.mercury_junction.hero-side-by-side
+  - sdc.mercury_meadow.cta
+  - sdc.mercury_meadow.hero-billboard
+  - sdc.mercury_meadow.hero-side-by-side
+  - sdc.mercury_mixdown.cta
+  - sdc.mercury_mixdown.hero-billboard
+  - sdc.mercury_mixdown.hero-side-by-side
+  - sdc.mercury_mosaic.cta
+  - sdc.mercury_mosaic.hero-billboard
+  - sdc.mercury_mosaic.hero-side-by-side
+  - sdc.mercury_orbit.cta
+  - sdc.mercury_orbit.hero-billboard
+  - sdc.mercury_orbit.hero-side-by-side
+  - sdc.mercury_plinth.cta
+  - sdc.mercury_plinth.hero-billboard
+  - sdc.mercury_plinth.hero-side-by-side
+  - sdc.mercury_tangram.cta
+  - sdc.mercury_tangram.hero-billboard
+  - sdc.mercury_tangram.hero-side-by-side
+  - sdc.mercury_vitrine.cta
+  - sdc.mercury_vitrine.hero-billboard
+  - sdc.mercury_vitrine.hero-side-by-side
+  - sdc.mercury_zine.cta
+  - sdc.mercury_zine.hero-billboard
+  - sdc.mercury_zine.hero-side-by-side

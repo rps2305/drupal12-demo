@@ -1,0 +1,67 @@
+/**
+ * Orbit fonts: Montserrat (SIL OFL) for headings, Inter (SIL OFL) for body
+ * text. Put the font files in fonts/orbit/ next to this file, in the Drupal web
+ * root.
+ *
+ * Mercury draws headings and accordion titles at weight 600, buttons at 500 and
+ * navigation and badges at 400. "Orbit Display" sends each range to a different
+ * cut of Montserrat: regular for 400, medium for buttons, and Light (a static
+ * instance of the variable font at weight 300, made with fontTools) for
+ * everything from 600 up, so headings come out thin and wide.
+ */
+@font-face {
+  font-family: "Orbit Display";
+  font-style: normal;
+  font-weight: 100 450;
+  font-display: swap;
+  src: url(../fonts/orbit/Montserrat-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Orbit Display";
+  font-style: normal;
+  font-weight: 451 550;
+  font-display: swap;
+  src: url(../fonts/orbit/Montserrat-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Orbit Display";
+  font-style: normal;
+  font-weight: 551 900;
+  font-display: swap;
+  src: url(../fonts/orbit/Montserrat-Light.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Orbit Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/orbit/Inter-Regular.otf) format("opentype");
+}
+@font-face {
+  font-family: "Orbit Text";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/orbit/Inter-Italic.otf) format("opentype");
+}
+@font-face {
+  font-family: "Orbit Text";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../fonts/orbit/Inter-Medium.otf) format("opentype");
+}
+@font-face {
+  font-family: "Orbit Text";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/orbit/Inter-SemiBold.otf) format("opentype");
+}
+@font-face {
+  font-family: "Orbit Text";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/orbit/Inter-Bold.otf) format("opentype");
+}

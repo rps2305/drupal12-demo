@@ -1,0 +1,22 @@
+uuid: 605e5a4b-39b0-4aa3-8c43-ee5a4f619732
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_plinth
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_plinth_messages
+theme: mercury_plinth
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

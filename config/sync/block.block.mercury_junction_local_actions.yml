@@ -1,0 +1,20 @@
+uuid: 876e8356-f8b3-4fe9-97ec-9642848e77a2
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_junction
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_junction_local_actions
+theme: mercury_junction
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

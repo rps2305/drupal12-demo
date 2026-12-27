@@ -1,0 +1,22 @@
+uuid: 71489079-d5fe-474b-9a31-60f2c3e13be7
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_vitrine
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_vitrine_messages
+theme: mercury_vitrine
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

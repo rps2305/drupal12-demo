@@ -1,0 +1,22 @@
+uuid: c65cb706-0cc3-44d3-bd18-16bf51ae8083
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_flatpack
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_flatpack_messages
+theme: mercury_flatpack
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

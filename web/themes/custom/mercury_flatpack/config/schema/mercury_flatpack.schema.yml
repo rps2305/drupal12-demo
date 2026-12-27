@@ -1,0 +1,13 @@
+mercury_flatpack.settings:
+  type: theme_settings
+  label: "MercuryFlatpack settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_flatpack\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

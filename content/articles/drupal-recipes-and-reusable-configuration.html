@@ -1,0 +1,25 @@
+---
+title: Drupal Recipes and Reusable Configuration
+summary: Recipes apply a ready-made set of modules and configuration once, without locking you in.
+category: Development
+tags: [Recipes, Configuration, Site building]
+image: hometown-tool-wall
+date: 2026-12-24
+related: [building-modern-websites-with-drupal, what-is-new-in-drupal-12]
+---
+<h2>What a recipe does</h2>
+<p>A recipe is a folder with a <code>recipe.yml</code> file. It can list modules and themes to install, configuration to import or change and default content to create. You apply it to a site, and afterwards the result is ordinary configuration that you own.</p>
+<h2>Why not an installation profile</h2>
+<p>A profile is chosen at installation and stays with the site. A recipe can be applied at any time and leaves no runtime dependency behind. That makes recipes good building blocks: a media type here, a text format there, an editorial workflow later.</p>
+<h2>Core examples</h2>
+<p>Drupal core includes recipes for image and video media types, HTML text formats, responsive image styles, a content editor role and more. This demo applies the image media type, the basic and full HTML editors and the standard responsive images recipes before adding its own configuration.</p>
+<h2>Applying one</h2>
+<p>From the Drupal root, <code>dr recipe:apply core/recipes/image_media_type</code> does the job. Read the recipe first: config actions can change existing settings. Test on a copy and commit the exported configuration afterwards.</p>
+<h2>Recipes and configuration management</h2>
+<p>The two complement each other. A recipe is a way to introduce something. Configuration export and import is how the chosen state travels between your environments. Once exported, your site no longer cares which recipe created a view.</p>
+<h2>Content in recipes</h2>
+<p>Recipes can carry default content, which is how Mercury Styler's sample pages work. Content applied this way is a starting point; editors will change it. Make sure reapplying it does not duplicate items or overwrite edits.</p>
+<h2>Writing your own</h2>
+<p>If your organisation sets up similar sites repeatedly, a small recipe can capture the shared parts: an article type, a few roles, sensible text formats. Keep each recipe focused on one purpose and let larger ones include smaller ones.</p><p>Test a recipe on an empty site and on a site that already has some of the configuration, because those behave differently. State in its description what it changes. Version it with the rest of your code and update it when you learn something, remembering that sites where it was already applied will not change. For keeping existing environments aligned, configuration export and import remains the right tool.</p>
+<p>A short README beside the recipe, with an example command, helps the next person use it with confidence.</p>
+<p>Learn more in the <a href="https://www.drupal.org/docs/extending-drupal/drupal-recipes">Drupal Recipes documentation</a>, and see how the sample pages of <a href="/articles/exploring-mercury-styler">Mercury Styler</a> use the same mechanism.</p>

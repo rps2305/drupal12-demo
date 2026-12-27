@@ -1,0 +1,56 @@
+/* Hometown: a small-town Main Street. Cream paper, brick red doors,
+   marigold bunting and a teal shopfront, with sign-painter headings over a
+   bookish serif. Friendly corners, soft shadows. Light scheme. */
+:root, .dark {
+  --background: #fbf5ea;
+  --foreground: #2a1f17;
+  --card: #fffaf2;
+  --card-foreground: #2a1f17;
+  --primary: #a3302a;
+  --primary-foreground: #fffaf2;
+  --secondary: #f2bd4b;
+  --secondary-foreground: #2a1f17;
+  --muted: #efe4cf;
+  --muted-foreground: #5a4636;
+  --accent: #2e5e63;
+  --accent-foreground: #fbf5ea;
+  --destructive: #a3302a;
+  --destructive-foreground: #fffaf2;
+  --border: #dfcfb4;
+  --input: #dfcfb4;
+  /* Mercury draws the focus ring at 50% opacity: dark brown reaches 3:1 on
+     cream, the cards, kraft and marigold, which is where the buttons are. */
+  --ring: #2a1f17;
+  --font-sans: "Hometown Display", "Bookman Old Style", Bookman, Georgia, serif;
+  --font-body: "Hometown Text", Georgia, "Times New Roman", serif;
+  --font-serif: "Hometown Text", Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: 0 1px 2px rgb(42 31 23 / 0.06);
+  --shadow-xs: 0 1px 2px rgb(42 31 23 / 0.07);
+  --shadow-sm: 0 1px 3px rgb(42 31 23 / 0.08);
+  --shadow: 0 2px 6px rgb(42 31 23 / 0.08);
+  --shadow-md: 0 4px 12px rgb(42 31 23 / 0.08);
+  --shadow-lg: 0 2px 4px rgb(42 31 23 / 0.06), 0 12px 28px rgb(42 31 23 / 0.09);
+  --shadow-xl: 0 16px 36px rgb(42 31 23 / 0.1);
+  --shadow-2xl: 0 24px 48px rgb(42 31 23 / 0.12);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

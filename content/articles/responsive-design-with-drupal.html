@@ -1,0 +1,27 @@
+---
+title: Responsive Design with Drupal
+summary: Layouts, images and typography that adapt from a phone to a large desktop screen.
+category: Design systems
+tags: [Responsive, Images, Theming]
+image: mosaic-window-grid
+date: 2026-12-22
+related: [understanding-single-directory-components, improving-drupal-performance]
+---
+<h2>Design for the narrow screen first</h2>
+<p>A phone forces choices about what matters. Start with one column, a readable measure and the essential action. Then use extra width to arrange, not to add clutter.</p>
+<h2>Layout with components</h2>
+<p>Mercury's section and grid components let an editor choose column splits for wide screens and a separate column count for small ones. Using those options keeps behaviour consistent. Hand-written widths in body text tend to break on somebody's device.</p>
+<h2>Responsive images</h2>
+<p>Drupal's Responsive Image module maps image styles to breakpoints so that browsers download a suitable file. Converting derivatives to WebP reduces size further. Lazy loading postpones images that are still off screen. The original upload stays untouched.</p>
+<h2>Type that scales</h2>
+<p>Large display headings can overflow narrow screens, especially in wide fonts. Several Mercury Styler styles step down their largest heading sizes on phones. When you choose a heading size in Canvas, preview it at phone width.</p>
+<h2>Navigation</h2>
+<p>A menu that fits on a desktop needs another form on a phone. Whatever pattern you use, it must be reachable by keyboard, announce whether it is open and not trap focus.</p>
+<h2>Test real sizes</h2>
+<p>This project checks four viewport widths: 390, 768, 1440 and 1920 pixels. Look for horizontal scrolling, clipped text, buttons that wrap badly and images that lose their subject when cropped. Then try zooming the browser to 200 per cent.</p>
+<h2>Performance is part of responsiveness</h2>
+<p>A layout that adapts but loads megabytes of images is not friendly to someone on a mobile connection. Read <a href="/articles/improving-drupal-performance">improving Drupal performance</a> and keep an eye on page weight as content grows.</p>
+<h2>Content decides breakpoints</h2>
+<p>Do not design only for the devices you happen to own. Narrow the window slowly and watch where a layout starts to strain: a heading that breaks badly, a column too thin to read, a card that stretches awkwardly. That point is where a layout should change.</p><p>Editors influence this too. Very long headings, wide tables and images with important detail at the edges cause trouble on small screens. A short guideline and a habit of previewing on a phone width before publishing prevent most of it, and cost far less than adding special rules to the theme for each exception.</p>
+<p>Check again after adding a new style or component, because fonts with wider letters can change where a layout breaks. A quick pass through the main pages is usually enough to find trouble.</p>
+<p>See Drupal's <a href="https://www.drupal.org/docs/core-modules-and-themes/core-modules/responsive-image-module">Responsive Image documentation</a>.</p>

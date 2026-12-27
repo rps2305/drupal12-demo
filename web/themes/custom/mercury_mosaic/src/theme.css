@@ -1,0 +1,50 @@
+/* Mosaic: bright and formal. White ground and ink text, with magenta,
+   sunflower, cyan and lime as color blocks.
+   Serif headings, small corners, no shadows. Light scheme. */
+:root, .dark {
+  --background: #ffffff;
+  --foreground: #14182b;
+  --card: #f3f4f6;
+  --card-foreground: #14182b;
+  --primary: #c2185b;
+  --primary-foreground: #ffffff;
+  --secondary: #ffcc33;
+  --secondary-foreground: #14182b;
+  --muted: #c5e86c;
+  --muted-foreground: #14182b;
+  --accent: #00a3e0;
+  --accent-foreground: #14182b;
+  --destructive: #c2185b;
+  --destructive-foreground: #ffffff;
+  --border: #d3d7de;
+  --input: #d3d7de;
+  /* Mercury draws the focus ring at 50% opacity: ink gives 3:1 or more on
+     white, sunflower and lime, which is where this page puts its buttons. */
+  --ring: #14182b;
+  --font-sans: "Mosaic Display", Georgia, "Times New Roman", serif;
+  --font-body: "Mosaic Text", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Mosaic Display", Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 0.125rem;
+  --shadow-2xs: none; --shadow-xs: none; --shadow-sm: none; --shadow: none;
+  --shadow-md: none; --shadow-lg: none; --shadow-xl: none; --shadow-2xl: none;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

@@ -1,0 +1,13 @@
+mercury_orbit.settings:
+  type: theme_settings
+  label: "MercuryOrbit settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_orbit\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

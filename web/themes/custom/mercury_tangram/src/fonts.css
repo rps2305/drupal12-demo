@@ -1,0 +1,30 @@
+/**
+ * Tangram fonts: Urbanist Bold (SIL OFL), a geometric face in the spirit of
+ * Avant Garde, for headings; DM Sans (SIL OFL) for body text. Put the font
+ * files in fonts/tangram/ in the fonts folder of this theme.
+ *
+ * Mercury draws headings at weight 600 and buttons at 500, so "Tangram Display"
+ * declares only weight 700. The browser then draws every heading, button and
+ * badge from the variable font at 700, and nothing is faux-bolded.
+ */
+@font-face {
+  font-family: "Tangram Display";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/tangram/Urbanist-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Tangram Text";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url(../fonts/tangram/DMSans-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Tangram Text";
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url(../fonts/tangram/DMSans-Italic-Variable.ttf) format("truetype");
+}

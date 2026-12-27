@@ -1,0 +1,32 @@
+---
+title: Local Drupal Development with DDEV
+summary: A repeatable local environment with the right PHP and database versions in a few commands.
+category: Development
+tags: [DDEV, Tooling, Docker]
+image: orbit-console
+date: 2026-12-24
+related: [running-drupal-in-docker, building-modern-websites-with-drupal]
+---
+<h2>Why a containerised environment</h2>
+<p>Drupal 12 needs PHP 8.5 and a supported database. Installing those by hand on every laptop leads to small differences that surface as strange bugs. DDEV runs each project in containers described by a file in the repository, so everyone gets the same stack.</p>
+<h2>The essentials</h2>
+<p>The <code>.ddev/config.yaml</code> file names the project, its type, document root, PHP version and database. Then the daily commands are short:</p>
+<ul>
+<li><code>ddev start</code> starts the containers and prints the address.</li>
+<li><code>ddev composer install</code> installs dependencies.</li>
+<li><code>ddev exec dr cr</code> rebuilds caches.</li>
+<li><code>ddev exec dr config:export -y</code> writes configuration to disk.</li>
+<li><code>ddev launch</code> opens the site in a browser.</li>
+</ul>
+<h2>Useful extras</h2>
+<p>DDEV captures outgoing mail with Mailpit, so a test form never emails a real person. Xdebug can be switched on only when you are debugging, which keeps everyday requests fast.</p>
+<h2>Keep environments separate</h2>
+<p>Local settings, such as verbose errors and disabled caches, belong to local files that are not used in production. A developer should never need production passwords or a copy of the production database to start working. Ship starter content as definitions instead.</p>
+<h2>Not for production</h2>
+<p>DDEV is a development tool. Production has different goals: a minimal image, no development dependencies, persistent storage and hardened settings. This project therefore has a separate Docker Compose stack, described in <a href="/articles/running-drupal-in-docker">running Drupal in Docker</a>.</p>
+<h2>A note on drush</h2>
+<p>Drupal 12 introduces the <code>dr</code> tool in core, and Drush 15 registers its commands there. If an old habit of typing <code>drush</code> tells you to use <code>dr</code>, that is expected.</p>
+<h2>Bringing a new developer on board</h2>
+<p>A good test of a local setup is to hand the repository to somebody new. They should be able to clone it, run one install script and see the site with its demonstration content, without asking for files over chat. If a step needs explaining, add it to the script or to the README.</p><p>Do the same test yourself now and then by deleting the local database and building again. Configuration that was never exported and content that only exists on one laptop show up immediately. It is a few minutes of work that prevents a long afternoon later. Keep the project file under version control, update DDEV deliberately and write down which version the team uses, so that a surprising difference can be traced to its cause.</p>
+<p>Finally, agree where local notes belong, so that workarounds do not stay in one person's shell history.</p>
+<p>Installation instructions are at <a href="https://docs.ddev.com">docs.ddev.com</a>.</p>

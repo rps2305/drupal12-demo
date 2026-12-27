@@ -1,0 +1,22 @@
+uuid: 5d8e3f40-72f3-446d-af94-34647546f62b
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_hometown
+_core:
+  default_config_hash: T0wbI6qVdThbbIqXDZFg_1VZ3_ittXBdEoUH7d7ux_E
+id: mercury_hometown_local_tasks
+theme: mercury_hometown
+region: content
+weight: -20
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {}

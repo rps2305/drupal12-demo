@@ -1,0 +1,17 @@
+<div class="d12-compare">
+  <form method="get">
+    {% for side, chosen in {left: left, right: right} %}
+      <label>{{ side|capitalize }} style
+        <select name="{{ side }}">
+          {% for style in styles %}<option value="{{ style.id }}"{% if style.id == chosen.id %} selected{% endif %}>{{ style.name }}</option>{% endfor %}
+        </select>
+      </label>
+    {% endfor %}
+    <button type="submit" class="d12-button">Compare</button>
+  </form>
+  <div class="d12-compare__frames">
+    {% for chosen in [left, right] %}
+      <figure><figcaption>{{ chosen.name }}</figcaption><iframe src="{{ chosen.frame }}" title="Home page in the {{ chosen.name }} style" loading="lazy"></iframe></figure>
+    {% endfor %}
+  </div>
+</div>

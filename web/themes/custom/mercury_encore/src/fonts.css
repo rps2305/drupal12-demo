@@ -1,0 +1,36 @@
+/**
+ * Encore fonts: Anton (SIL OFL) for headings, Lora (SIL OFL) for body text. Put
+ * the font files in fonts/encore/ in the fonts folder of this theme.
+ *
+ * Anton has a single weight and no italic. "Encore Display" declares it for
+ * every weight, so the browser never draws a faux bold, and borrows Lora Italic
+ * for italic text, such as testimonial quotes, instead of slanting Anton.
+ */
+@font-face {
+  font-family: "Encore Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/encore/Anton-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Encore Display";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/encore/Lora-Italic-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Encore Text";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/encore/Lora-Variable.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Encore Text";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/encore/Lora-Italic-Variable.ttf) format("truetype");
+}

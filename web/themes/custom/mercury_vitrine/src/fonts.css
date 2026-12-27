@@ -1,0 +1,47 @@
+/**
+ * Vitrine fonts: Cardo (SIL OFL) for headings, Crimson Text (SIL OFL) for serif
+ * body text. Put the font files in fonts/vitrine/ next to this file, in the
+ * Drupal web root.
+ */
+@font-face {
+  font-family: "Vitrine Display";
+  font-style: normal;
+  font-weight: 100 550;
+  font-display: swap;
+  src: url(../fonts/vitrine/Cardo-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Vitrine Display";
+  font-style: normal;
+  font-weight: 551 900;
+  font-display: swap;
+  src: url(../fonts/vitrine/Cardo-Bold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Vitrine Text";
+  font-style: normal;
+  font-weight: 100 450;
+  font-display: swap;
+  src: url(../fonts/vitrine/CrimsonText-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Vitrine Text";
+  font-style: normal;
+  font-weight: 451 650;
+  font-display: swap;
+  src: url(../fonts/vitrine/CrimsonText-SemiBold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Vitrine Text";
+  font-style: normal;
+  font-weight: 651 900;
+  font-display: swap;
+  src: url(../fonts/vitrine/CrimsonText-Bold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Vitrine Text";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/vitrine/CrimsonText-Italic.ttf) format("truetype");
+}

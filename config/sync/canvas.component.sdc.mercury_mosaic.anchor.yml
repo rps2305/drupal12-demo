@@ -1,0 +1,30 @@
+uuid: 8a87467c-293d-4914-973a-4d19f7f2b5ef
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_mosaic
+active_version: '5524813695409257'
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        id:
+          required: true
+          field_type: string
+          field_storage_settings: {}
+          field_instance_settings: {}
+          field_widget: string_textfield
+          default_value:
+            -
+              value: anchor-id
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {}
+    fallback_metadata:
+      slot_definitions: {}
+label: Anchor
+id: sdc.mercury_mosaic.anchor
+provider: mercury_mosaic
+source: sdc
+source_local_id: 'mercury_mosaic:anchor'

@@ -1,0 +1,54 @@
+/**
+ * Zine fonts: Liberation Serif (SIL OFL) for headings and for bold and italic
+ * words, Anonymous Pro (SIL OFL) for running text. Put the font files in
+ * fonts/zine/ in the fonts folder of this theme.
+ *
+ * Mercury draws headings at weight 600 and buttons at 500. "Zine Display" maps
+ * every weight to the bold file, so headings are bold and never faux-bolded.
+ *
+ * "Zine Text" is a cut-and-paste family on purpose: regular text is the
+ * typewriter mono, but <strong> switches to Times Bold and <em> to Times
+ * Italic, so one paragraph mixes typefaces like a pasted-up page.
+ */
+@font-face {
+  font-family: "Zine Display";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/zine/LiberationSerif-Bold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Zine Display";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(../fonts/zine/LiberationSerif-BoldItalic.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Zine Text";
+  font-style: normal;
+  font-weight: 100 500;
+  font-display: swap;
+  src: url(../fonts/zine/AnonymousPro-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Zine Text";
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url(../fonts/zine/LiberationSerif-Bold.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Zine Text";
+  font-style: italic;
+  font-weight: 100 500;
+  font-display: swap;
+  src: url(../fonts/zine/LiberationSerif-Italic.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Zine Text";
+  font-style: italic;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url(../fonts/zine/LiberationSerif-BoldItalic.ttf) format("truetype");
+}

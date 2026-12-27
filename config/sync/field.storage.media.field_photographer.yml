@@ -1,0 +1,21 @@
+uuid: 219df09c-b105-4365-9cc5-0bc6acaeeb18
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.field_photographer
+field_name: field_photographer
+entity_type: media
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {}
+persist_with_no_fields: false
+custom_storage: false

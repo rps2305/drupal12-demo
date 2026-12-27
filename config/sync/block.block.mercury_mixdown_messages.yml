@@ -1,0 +1,22 @@
+uuid: a2745eb2-208c-42b1-af40-09dd14fb1d8f
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_mixdown
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_mixdown_messages
+theme: mercury_mixdown
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

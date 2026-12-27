@@ -1,0 +1,20 @@
+uuid: 40477831-190b-4203-a2d9-c691fe4474ad
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_zine
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_zine_local_actions
+theme: mercury_zine
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

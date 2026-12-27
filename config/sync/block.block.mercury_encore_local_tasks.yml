@@ -1,0 +1,22 @@
+uuid: 3d56b108-7ade-4056-87bd-75c85fc275e5
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_encore
+_core:
+  default_config_hash: T0wbI6qVdThbbIqXDZFg_1VZ3_ittXBdEoUH7d7ux_E
+id: mercury_encore_local_tasks
+theme: mercury_encore
+region: content
+weight: -20
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {}

@@ -1,0 +1,8 @@
+switcher:
+  css:
+    component:
+      css/switcher.css: {}
+showcase:
+  css:
+    component:
+      css/showcase.css: {}

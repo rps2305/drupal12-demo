@@ -1,0 +1,20 @@
+uuid: 47786579-2e09-4a4e-ab7c-0d651e0da63c
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_vitrine
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: mercury_vitrine_page_title
+theme: mercury_vitrine
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {}

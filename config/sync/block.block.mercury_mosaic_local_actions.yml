@@ -1,0 +1,20 @@
+uuid: 04963eb5-8117-4f19-ad64-5cb050b0f0aa
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_mosaic
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_mosaic_local_actions
+theme: mercury_mosaic
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

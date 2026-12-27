@@ -1,0 +1,13 @@
+mercury_meadow.settings:
+  type: theme_settings
+  label: "MercuryMeadow settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_meadow\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

@@ -1,0 +1,12 @@
+uuid: 9a637136-7501-49a9-9e22-f90e64b219fa
+langcode: en
+status: true
+dependencies: {}
+_core:
+  default_config_hash: sL588ui1E_8-2c_UupwyYxcqX2OVyMFp3HTLbbFqvPc
+id: global
+label: Global
+tags:
+  canonical_url: '[current-page:url]'
+  title: '[current-page:title] | [site:name]'
+  description: 'A Drupal 12 demonstration site showing twelve Mercury Styler themes.'

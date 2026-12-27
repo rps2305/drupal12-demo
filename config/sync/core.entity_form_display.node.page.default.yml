@@ -1,0 +1,88 @@
+uuid: 0b5debad-2d28-4886-ab89-273ca7f74f6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.page.body
+    - field.field.node.page.field_cta
+    - field.field.node.page.field_gallery
+    - field.field.node.page.field_image
+    - field.field.node.page.field_summary
+    - node.type.page
+  module:
+    - path
+id: node.page.default
+targetEntityType: node
+bundle: page
+mode: default
+content:
+  body:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings: {}
+    third_party_settings: {}
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {}
+    third_party_settings: {}
+  field_cta:
+    type: link_default
+    weight: 4
+    region: content
+    settings: {}
+    third_party_settings: {}
+  field_gallery:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings: {}
+    third_party_settings: {}
+  field_image:
+    type: media_library_widget
+    weight: 0
+    region: content
+    settings: {}
+    third_party_settings: {}
+  field_summary:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings: {}
+    third_party_settings: {}
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {}
+    third_party_settings: {}
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {}
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {}
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {}
+hidden:
+  promote: true
+  sticky: true

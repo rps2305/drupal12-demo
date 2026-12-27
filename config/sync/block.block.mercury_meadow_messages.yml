@@ -1,0 +1,22 @@
+uuid: 0b30d8fa-6c10-4304-837a-ee0399ebf3b0
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_meadow
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_meadow_messages
+theme: mercury_meadow
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

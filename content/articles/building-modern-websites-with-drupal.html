@@ -1,0 +1,26 @@
+---
+title: Building Modern Websites with Drupal
+summary: A practical order of work for a new Drupal project, from content model to deployment.
+category: Development
+tags: [Site building, Content modelling, Core]
+image: plinth-diagonal-facade
+date: 2026-12-17
+related: [drupal-recipes-and-reusable-configuration, local-drupal-development-with-ddev]
+---
+<h2>Start with the content</h2>
+<p>Drupal's strength is structured content. Before thinking about colours, list what you publish: articles, events, people, products. For each, decide which information is separate and reusable. A date in its own field can be sorted and filtered. A date typed into a paragraph cannot.</p>
+<h2>Model relationships</h2>
+<p>Taxonomies group content, and entity references connect it. This demo gives every article one category and several tags, and lets editors point to related reading. Views then turns those relationships into listings without custom code.</p>
+<h2>Manage media once</h2>
+<p>Upload an image to the media library with alternative text and credit, then reuse it. Image styles create the sizes each layout needs. Read more in <a href="/articles/managing-digital-media-in-drupal">managing digital media in Drupal</a>.</p>
+<h2>Choose how pages are composed</h2>
+<p>Repeating content suits field display settings. Landing pages that editors arrange themselves suit Drupal Canvas. Using both is normal: here the articles are structured content and the home page is composed visually.</p>
+<h2>Keep configuration in Git</h2>
+<p>Content types, views, roles and layouts are configuration. Export them, commit them and import them on the next environment. Content is different: it lives in the database, so decide how demonstration or starter content is created. This project ships definitions and a script that only adds what is missing.</p>
+<h2>Plan for running it</h2>
+<p>A site needs scheduled cron, backups that have been restored at least once, updates and monitoring. Decide who does each of these before launch. Our articles on <a href="/articles/running-drupal-in-docker">running Drupal in Docker</a> and <a href="/articles/drupal-security-best-practices">security practices</a> go further.</p>
+<h2>Resist custom code until you need it</h2>
+<p>Core and well-maintained contributed modules cover a great deal. Every custom module is something you must carry through the next major upgrade. When you do write code, keep it small and focused, like the style switcher on this site.</p>
+<h2>Agree on what done means</h2>
+<p>Before building, write down how you will know the site works. Which pages must an editor be able to create without help? Which devices and browsers matter? What accessibility level is expected, and how will it be checked? How long may a page take to load?</p><p>These answers guide decisions that are expensive to change later. They also give the project a finish line, which protects it from endless refinement. Demonstrate the editing experience to real editors early, using real content rather than placeholder text. Their confusion is the most useful feedback you will get, and it is far cheaper to act on it in week two than after launch.</p>
+<p>The <a href="https://www.drupal.org/docs">official documentation</a> is the best next stop.</p>

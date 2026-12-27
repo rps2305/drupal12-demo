@@ -1,0 +1,13 @@
+mercury_zine.settings:
+  type: theme_settings
+  label: "MercuryZine settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_zine\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

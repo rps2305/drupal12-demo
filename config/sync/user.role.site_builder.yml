@@ -1,0 +1,53 @@
+uuid: fd9438c9-17d6-4dd2-a6c3-2171e6a9dc4f
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - media.type.image
+    - node.type.article
+    - node.type.page
+    - taxonomy.vocabulary.tags
+  module:
+    - canvas
+    - filter
+    - media
+    - navigation
+    - node
+    - path
+    - system
+    - taxonomy
+id: site_builder
+label: 'Site Builder'
+weight: 3
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access content overview'
+  - 'access media overview'
+  - 'access navigation'
+  - 'administer brand kit'
+  - 'administer code components'
+  - 'administer components'
+  - 'administer menu'
+  - 'administer page template'
+  - 'create article content'
+  - 'create canvas_page'
+  - 'create image media'
+  - 'create media'
+  - 'create page content'
+  - 'create terms in tags'
+  - 'create url aliases'
+  - 'delete canvas_page'
+  - 'delete own article content'
+  - 'delete own page content'
+  - 'edit any article content'
+  - 'edit any image media'
+  - 'edit any page content'
+  - 'edit canvas_page'
+  - 'edit terms in tags'
+  - 'publish auto-saves'
+  - 'use text format basic_html'
+  - 'view media'
+  - 'view own unpublished content'
+  - 'view the administration theme'

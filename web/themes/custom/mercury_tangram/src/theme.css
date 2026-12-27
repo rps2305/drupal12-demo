@@ -1,0 +1,55 @@
+/* Tangram: a playful color-block look. Cream ground, violet brand color,
+   butter, mint and bubblegum blocks, pill-shaped corners and flat
+   sticker shadows. Light scheme. */
+:root, .dark {
+  --background: #fff8ef;
+  --foreground: #2a1a3a;
+  --card: #ffffff;
+  --card-foreground: #2a1a3a;
+  --primary: #5b34d6;
+  --primary-foreground: #fff8ef;
+  --secondary: #ffdf6e;
+  --secondary-foreground: #2a1a3a;
+  --muted: #ffd3e4;
+  --muted-foreground: #2a1a3a;
+  --accent: #b5edcf;
+  --accent-foreground: #2a1a3a;
+  --destructive: #d62d4f;
+  --destructive-foreground: #ffffff;
+  --border: #2a1a3a;
+  --input: #2a1a3a;
+  /* Mercury draws the focus ring at 50% opacity: plum gives 3:1 or more on every light block. */
+  --ring: #2a1a3a;
+  --font-sans: "Tangram Display", "Century Gothic", "Avenir Next", sans-serif;
+  --font-body: "Tangram Text", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: ui-serif, Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 1.75rem;
+  --shadow-2xs: none;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow: none;
+  --shadow-md: 4px 4px 0 0 #2a1a3a;
+  --shadow-lg: 6px 6px 0 0 #2a1a3a;
+  --shadow-xl: 6px 6px 0 0 #2a1a3a;
+  --shadow-2xl: 8px 8px 0 0 #2a1a3a;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

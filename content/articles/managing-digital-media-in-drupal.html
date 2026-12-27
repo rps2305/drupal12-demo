@@ -1,0 +1,30 @@
+---
+title: Managing Digital Media in Drupal
+summary: One library, reusable items, consistent alternative text and a clear record of where images came from.
+category: Digital experiences
+tags: [Media, Images, Editing]
+image: vitrine-card-catalog
+date: 2026-12-23
+related: [responsive-design-with-drupal, building-accessible-digital-experiences]
+---
+<h2>Media as content</h2>
+<p>Core's Media and Media Library modules treat an image, document or video as a reusable item with its own fields. Editors upload once and reference it many times. Replace the file, and every place that uses it follows.</p>
+<h2>Fields worth adding</h2>
+<p>A file name is not documentation. On this site each image records alternative text, the photographer, the source address and the licence. When someone asks whether a picture may be used in a brochure, the answer is in the library.</p>
+<h2>Alternative text</h2>
+<p>Describe what matters about the image in its context, briefly. Avoid starting with "image of". If an image is purely decorative, it should not add noise for screen reader users.</p>
+<h2>Sizes and formats</h2>
+<p>Store a good original and let image styles produce derivatives. A card needs a much smaller file than a hero. WebP output keeps quality at a lower size. Set sensible upload limits so a camera original of dozens of megabytes does not slip through.</p>
+<h2>Licensing</h2>
+<p>Stock photography is free only under its terms. Keep the licence and source with the file, do not imply endorsement by people shown and do not hotlink images from another service. Download them into your own library, where you control availability and privacy.</p>
+<h2>Housekeeping</h2>
+<ul>
+<li>Agree on naming so items are searchable.</li>
+<li>Check for duplicates before uploading.</li>
+<li>Include the files directory in backups, not only the database.</li>
+<li>Protect private files with the private file system.</li>
+</ul>
+<h2>A workflow that holds up</h2>
+<p>Agree who may upload, and what has to be filled in before an item is saved. Make alternative text required, which Drupal does by default for image fields. Ask for the source and licence at the moment of upload, because nobody remembers them six months later.</p><p>Review the library regularly. Look for items without a credit, very large originals and images that are no longer used anywhere. Before deleting, check where an item is referenced, since removing it affects every page that shows it. For demonstration sites like this one, a manifest file that lists every image with its photographer and source gives a second record that lives in version control and can rebuild the library from scratch.</p>
+<p>Give one person responsibility for this review, and schedule it, so that it does happen.</p>
+<p>That last pair matters: a restored database without its files leaves broken images everywhere. See <a href="/articles/running-drupal-in-docker">running Drupal in Docker</a> for persistent storage, and the <a href="https://www.drupal.org/docs/core-modules-and-themes/core-modules/media-module">Media module documentation</a>.</p>

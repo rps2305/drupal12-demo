@@ -1,0 +1,20 @@
+uuid: 916ba72c-5115-402f-9bb2-bba234ca498d
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_meadow
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_meadow_local_actions
+theme: mercury_meadow
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

@@ -1,0 +1,30 @@
+uuid: 9a5a983d-e0ab-4608-a4e6-c5466dc4233e
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_orbit
+active_version: '5524813695409257'
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        id:
+          required: true
+          field_type: string
+          field_storage_settings: {}
+          field_instance_settings: {}
+          field_widget: string_textfield
+          default_value:
+            -
+              value: anchor-id
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {}
+    fallback_metadata:
+      slot_definitions: {}
+label: Anchor
+id: sdc.mercury_orbit.anchor
+provider: mercury_orbit
+source: sdc
+source_local_id: 'mercury_orbit:anchor'

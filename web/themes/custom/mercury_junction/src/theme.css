@@ -1,0 +1,50 @@
+/* Junction: railway signage. White and near-black with three line colors,
+   red, yellow and blue, and a humanist sans for every sign. Small corners,
+   no shadows. Light scheme. */
+:root, .dark {
+  --background: #ffffff;
+  --foreground: #121417;
+  --card: #f2f2ef;
+  --card-foreground: #121417;
+  --primary: #c8202d;
+  --primary-foreground: #ffffff;
+  --secondary: #ffcd00;
+  --secondary-foreground: #121417;
+  --muted: #ecebe6;
+  --muted-foreground: #45484d;
+  --accent: #0b4ea2;
+  --accent-foreground: #ffffff;
+  --destructive: #c8202d;
+  --destructive-foreground: #ffffff;
+  --border: #d0d0ca;
+  --input: #d0d0ca;
+  /* Mercury draws the focus ring at 50% opacity: near-black reaches 3:1 on
+     white, platform gray and yellow, which is where the buttons are. */
+  --ring: #121417;
+  --font-sans: "Junction Display", "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+  --font-body: "Junction Text", "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius: 0.25rem;
+  --shadow-2xs: none; --shadow-xs: none; --shadow-sm: none; --shadow: none;
+  --shadow-md: none; --shadow-lg: none; --shadow-xl: none; --shadow-2xl: none;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --navbar-height: calc(var(--spacing) * 15);
+  @media (min-width: 768px) {
+    --navbar-height: calc(var(--spacing) * 18);
+  }
+}
+
+/* Text on colored backgrounds. Mercury's text component asks for --foreground even inside a primary,
+   secondary or accent section or group, where the page's text color can be the wrong one. These rules let
+   text on its default color take the text color of the background it sits on, as headings already do.
+   Cards, accordions and muted panels inside a colored area go back to the page's text color. */
+:where(.text-primary-foreground, .bg-primary) { --on-surface: var(--primary-foreground); }
+:where(.text-secondary-foreground, .bg-secondary) { --on-surface: var(--secondary-foreground); }
+:where(.text-accent-foreground, .bg-accent) { --on-surface: var(--accent-foreground); }
+:where(.bg-background, .bg-card, .bg-muted) { --on-surface: initial; }
+:where(.bg-primary) { color: var(--primary-foreground); }
+:where(.bg-secondary) { color: var(--secondary-foreground); }
+:where(.bg-accent) { color: var(--accent-foreground); }
+.text-foreground { color: var(--on-surface, var(--foreground)); }

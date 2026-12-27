@@ -1,0 +1,13 @@
+uuid: 7c2cf715-3516-4047-9027-0282bbbf323c
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.d12_elements
+    - canvas.component.block.d12_style_gallery
+name: 'Drupal 12 Theme Showcase'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.d12_elements
+  - block.d12_style_gallery

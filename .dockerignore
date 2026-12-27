@@ -1,0 +1,15 @@
+.git
+.ddev
+.env
+.env.*
+vendor
+web/core
+web/modules/contrib
+web/themes/contrib
+web/profiles/contrib
+web/sites/*/files
+web/sites/*/settings.local.php
+web/sites/*/settings.ddev.php
+private
+backups
+node_modules

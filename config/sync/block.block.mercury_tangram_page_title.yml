@@ -1,0 +1,20 @@
+uuid: 084c8170-9126-40e7-8a96-5983f039639c
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_tangram
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: mercury_tangram_page_title
+theme: mercury_tangram
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {}

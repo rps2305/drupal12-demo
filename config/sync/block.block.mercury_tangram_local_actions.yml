@@ -1,0 +1,20 @@
+uuid: 837fdfc1-aa63-4a0f-a8aa-6a9d4d42f350
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_tangram
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_tangram_local_actions
+theme: mercury_tangram
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

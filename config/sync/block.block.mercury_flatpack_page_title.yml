@@ -1,0 +1,20 @@
+uuid: ab482e16-cc40-45b0-94d2-d6cd32c4619c
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_flatpack
+_core:
+  default_config_hash: Oh72CHUkp6cj6dbrXMK2hzCsM05w9cHVoD22rMLQUfk
+id: mercury_flatpack_page_title
+theme: mercury_flatpack
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {}

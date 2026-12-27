@@ -1,0 +1,22 @@
+uuid: f619646a-801d-4f9f-ba99-4ab55bdf53f7
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_mosaic
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_mosaic_messages
+theme: mercury_mosaic
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

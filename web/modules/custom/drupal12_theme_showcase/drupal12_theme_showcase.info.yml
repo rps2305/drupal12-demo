@@ -1,0 +1,7 @@
+name: 'Drupal 12 Theme Showcase'
+type: module
+description: 'Lets visitors preview the twelve Mercury Styler themes without changing the site default.'
+core_version_requirement: ^12
+package: 'Drupal 12 Demo'
+dependencies:
+  - drupal:page_cache

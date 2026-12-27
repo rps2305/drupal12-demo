@@ -1,0 +1,24 @@
+---
+title: Twelve Styles, One Drupal Website
+summary: How one set of content can be shown in twelve themes, and how each visitor keeps their own choice.
+category: Design systems
+tags: [Theming, Caching, Mercury Styler]
+image: mosaic-color-blocks
+date: 2026-12-15
+related: [exploring-mercury-styler, improving-drupal-performance]
+---
+<h2>The problem with demo sites</h2>
+<p>Comparing designs is hard when every design comes with different text and different pictures. A generous photograph can make a weak layout look strong. This site holds the content still: the same pages, menus, articles and images appear in every style.</p>
+<h2>Separating structure from appearance</h2>
+<p>Pages are built with Drupal Canvas from Mercury components. The generated themes share that component structure and differ in their design tokens, fonts and logo. Content is stored once, and the theme that renders a request decides how it looks.</p>
+<h2>Choosing a theme per request</h2>
+<p>Drupal asks a chain of theme negotiators which theme to use for each request. Our negotiator looks for a <code>style</code> parameter in the address, then for a cookie. Only the twelve known names are accepted. The site's default theme in configuration is never changed, so one visitor's experiment has no effect on anyone else.</p>
+<p>That also gives you shareable links: add <code>?style=orbit</code> to any address and the person you send it to sees the same design.</p>
+<h2>Keeping caches honest</h2>
+<p>Per-visitor variation and caching need care. Drupal's render cache and Dynamic Page Cache already vary by theme. The Internal Page Cache for anonymous visitors does not: it keys pages on the address. Without a change, the first person to load a page would decide its look for everybody. The demo module adds the chosen style to that cache key, so there is one cached copy per page and style.</p>
+<h2>A limit worth knowing</h2>
+<p>A reverse proxy or content delivery network in front of Drupal would need the same rule. If you add one, make it vary on the style cookie or let those requests pass through.</p>
+<h2>Try it</h2>
+<h2>What stays the same, what changes</h2>
+<p>The same in every style: the address of each page, the menus, the headings, the text, the images and the order in which components appear. Screen readers meet the same structure whichever theme is chosen, and search engines see one version of each page.</p><p>Different in every style: colours, typefaces, type scale, corner radius, shadows, logo and the default light or dark scheme. Those differences come from the generated theme and from nothing else in this project. We deliberately did not add a house style on top, because it would blur the comparison. The one shared element is the small selector in the corner, which is kept plain so that it reads the same everywhere. If you want to return to the standard look, choose Default style in that selector or add style=default to the address.</p>
+<p>Use the style button in the lower corner of any page, or open the <a href="/theme-showcase">Theme Showcase</a> to see all twelve with palettes and type samples. The <a href="/theme-showcase/compare">comparison view</a> puts two side by side.</p>

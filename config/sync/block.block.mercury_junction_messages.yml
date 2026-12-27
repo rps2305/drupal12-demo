@@ -1,0 +1,22 @@
+uuid: ca7f3980-b1a1-4d25-a3a6-8ce0351cc0de
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_junction
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_junction_messages
+theme: mercury_junction
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

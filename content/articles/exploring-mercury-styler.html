@@ -1,0 +1,23 @@
+---
+title: Exploring the Mercury Styler Design System
+summary: Mercury Styler generates a theme of your own from Mercury, in one of twelve distinct visual styles.
+category: Design systems
+tags: [Mercury Styler, Mercury, Theming]
+image: zine-cutting-mat
+date: 2026-12-14
+related: [twelve-styles-one-website, understanding-single-directory-components]
+---
+<h2>A generator, not a theme</h2>
+<p>Mercury Styler is easy to misread. It is not a theme you enable, and it does not offer a switch with twelve settings. It is a tool that copies the Mercury theme into your codebase and applies a style to the copy: fonts, colours, a logo and a default light or dark colour scheme.</p>
+<p>The generated theme belongs to your site. Mercury Styler does not update it, and you may uninstall the module afterwards. This follows Mercury's own advice not to build sub-themes on top of it, because Mercury changes quickly and makes no promise of backwards compatibility.</p>
+<h2>The twelve styles</h2>
+<p>Encore, Flatpack, Hometown, Junction, Meadow, Mixdown, Mosaic, Orbit, Plinth, Tangram, Vitrine and Zine each have a character. Encore is a community theatre in a dark room. Plinth is a Swiss architecture studio. Zine looks like a photocopy made after hours. Orbit, Mixdown, Vitrine and Encore default to dark schemes.</p>
+<h2>How a theme is made</h2>
+<p>One command does the work: <code>dr mercury-styler:generate plinth mercury_plinth</code>. The generator runs core's theme generator with Mercury's starter kit, then writes the style's token file, font files, logo and screenshot into the new theme. Fonts are self-hosted, so visitors do not contact a font service.</p>
+<h2>Design tokens do the heavy lifting</h2>
+<p>A style is mostly a set of CSS variables: background, foreground, primary, accent, border, radius, shadows and font families. Components refer to those variables rather than to fixed values. Change the tokens and every card, button and accordion follows.</p>
+<h2>What we did here</h2>
+<p>We generated all twelve themes and installed them side by side. A small custom module lets each visitor pick one without changing the site default for anyone else. See the <a href="/mercury-styler">Mercury Styler page</a> or jump to the <a href="/components">component library</a> and switch styles while you look.</p>
+<h2>Owning the result</h2>
+<p>Because the theme is yours, you can change a token, swap a font or adjust a component without waiting for anyone. The other side of that freedom is that improvements in newer Mercury releases do not arrive by themselves. Regenerating into the same folder is not an update mechanism; compare changes and apply what you want.</p><p>Commit the generated theme to Git. It is source code of your project, not a build artefact, and reviewers should be able to see what changed. Keep the font licence files with the fonts. If you only need one style, generate one. We generated twelve because comparing them is the purpose of this demonstration.</p>
+<p>Mercury Styler was written by Gábor Hojtsy. The source and releases are on the <a href="https://www.drupal.org/project/mercury_styler">project page</a>.</p>

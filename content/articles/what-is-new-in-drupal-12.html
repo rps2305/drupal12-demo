@@ -1,0 +1,30 @@
+---
+title: What Is New in Drupal 12?
+summary: The changes that matter most to site owners, editors and developers, and what is still on the roadmap.
+category: Drupal 12
+tags: [Drupal 12, Core, Developer experience]
+image: plinth-lattice
+date: 2026-12-12
+related: [introducing-drupal-12, drupal-recipes-and-reusable-configuration]
+---
+<h2>A blank start</h2>
+<p>Drupal 12 ships without a public-facing theme. Olivero, Claro, Stable 9 and nine modules moved to contributed projects, where they can be released on their own schedule. The administration interface uses the Default Admin theme, and new sites begin with a welcome page that points you towards a layout tool and a component system.</p>
+<h2>For site builders</h2>
+<p>Recipes remain the way to add a ready-made slice of functionality, such as a media type or a text format, without creating a permanent dependency. Visual page building is provided by Drupal Canvas, a contributed module whose 1.14 release is the first to support Drupal 12. The Mercury theme, version 1.0.6 and later, supplies a set of components that work with it.</p>
+<h2>For developers</h2>
+<ul>
+<li>PHP 8.5 and Symfony 8 are the new foundation.</li>
+<li>Hooks are written as methods on PHP classes and marked with attributes.</li>
+<li>Routes can be declared with attributes next to the controller code.</li>
+<li>HTMX is available natively for partial page updates.</li>
+<li>The <code>dr</code> command line tool covers installation, cache rebuilds, recipes, theme generation and more.</li>
+<li>More than 400 deprecated APIs have been removed.</li>
+</ul>
+<h2>Faster by default</h2>
+<p>Much of the performance work landed during Drupal 11 and is part of Drupal 12. On a cold cache, a page needs less than half of the database work it needed on Drupal 11.0. You still need sensible caching, image optimisation and hosting, but the starting point is better. Our article on <a href="/articles/improving-drupal-performance">improving Drupal performance</a> covers the rest.</p>
+<h2>What is not finished yet</h2>
+<p>It is worth separating what is available from what is planned. Available today: Drupal 12 core, Canvas 1.14, Mercury 1.0.6 and Mercury Styler 1.0. Still in progress: many contributed projects are preparing Drupal 12 releases, and Drupal CMS is not yet compatible. Experimental submodules, for example some of the artificial intelligence and headless features around Canvas, should be tested carefully before you rely on them.</p>
+<h2>Upgrade planning</h2>
+<h2>Who should move now</h2>
+<p>New projects that depend on a small set of well supported modules are good candidates. So are teams that want to learn Canvas and component based theming without the weight of older assumptions.</p><p>Sites with many contributed modules or a long history of custom code may prefer to stay on a supported Drupal 11 release while their dependencies catch up. That is a normal and responsible choice. Use the waiting time to remove deprecated code, retire modules nobody needs and move custom templates towards components. Each of those steps pays off whether you upgrade next month or next year.</p>
+<p>List the contributed projects your site uses and check each release page. Replace removed core modules with their contributed versions where you still need them. Run your tests on PHP 8.5 before you change anything in production. The <a href="https://www.drupal.org/docs">Drupal documentation</a> has the upgrade guides.</p>

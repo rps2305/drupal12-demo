@@ -1,0 +1,21 @@
+uuid: 448392fa-ff19-4d0a-87d7-c5bc821f7256
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_tangram
+active_version: 6d6367123c15a82a
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions: {}
+    fallback_metadata:
+      slot_definitions:
+        accordion_content:
+          title: 'Accordion content'
+          description: 'Only one of collapsible sections added can be open at a time.'
+label: 'Accordion container'
+id: sdc.mercury_tangram.accordion-container
+provider: mercury_tangram
+source: sdc
+source_local_id: 'mercury_tangram:accordion-container'

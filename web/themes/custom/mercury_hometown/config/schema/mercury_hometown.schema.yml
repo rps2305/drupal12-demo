@@ -1,0 +1,13 @@
+mercury_hometown.settings:
+  type: theme_settings
+  label: "MercuryHometown settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_hometown\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

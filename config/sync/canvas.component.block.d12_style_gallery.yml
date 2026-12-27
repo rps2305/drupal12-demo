@@ -1,0 +1,22 @@
+uuid: f7786137-a4d6-439f-9fce-3d38332aa9df
+langcode: en
+status: true
+dependencies:
+  module:
+    - drupal12_theme_showcase
+active_version: 6fc740b31dd699b5
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: d12_style_gallery
+        label: 'Style gallery'
+        label_display: '0'
+        provider: drupal12_theme_showcase
+    fallback_metadata:
+      slot_definitions: null
+label: 'Style gallery'
+id: block.d12_style_gallery
+provider: drupal12_theme_showcase
+source: block
+source_local_id: d12_style_gallery

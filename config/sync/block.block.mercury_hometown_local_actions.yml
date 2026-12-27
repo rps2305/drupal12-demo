@@ -1,0 +1,20 @@
+uuid: 0c46d8c1-b5a6-488d-ade6-6aed42e346ea
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mercury_hometown
+_core:
+  default_config_hash: ABoKnlk20KHqZRw_2Qr4EvaFvH4lnQ2nuhunHeE1JIU
+id: mercury_hometown_local_actions
+theme: mercury_hometown
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {}

@@ -1,0 +1,13 @@
+mercury_tangram.settings:
+  type: theme_settings
+  label: "MercuryTangram settings"
+  mapping:
+    scheme:
+      type: string
+      label: Color scheme
+      constraints:
+        Choice:
+          choices:
+            # @see \Drupal\mercury_tangram\Hook\ThemeHooks::themeSettingsFormAlter()
+            - light
+            - dark

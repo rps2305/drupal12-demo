@@ -1,0 +1,29 @@
+---
+title: Improving Drupal Performance
+summary: Measure first, then use Drupal's caches, lighter images and sensible server settings.
+category: Operations
+tags: [Performance, Caching, Images]
+image: orbit-launch-tower
+date: 2026-12-26
+related: [twelve-styles-one-website, responsive-design-with-drupal]
+---
+<h2>Measure before changing</h2>
+<p>Look at real pages with browser tools: time to first byte, page weight, the largest element and layout shifts. Guessing leads to effort in the wrong place.</p>
+<h2>Drupal's caching layers</h2>
+<p>Render caching stores pieces of pages with cache tags and contexts. Tags say what the piece depends on, so saving an article clears exactly what shows it. Contexts say what it varies by, such as theme, language or permissions. Dynamic Page Cache reuses the common parts for signed-in users, and Internal Page Cache serves whole pages to anonymous visitors.</p>
+<h2>Do not switch caches off to fix a bug</h2>
+<p>If content looks stale or one visitor sees another's variation, the cache metadata is wrong. Fix the context or tag. The style switcher on this site is a small example: it adds the chosen style to the page cache key.</p>
+<h2>Front end</h2>
+<ul>
+<li>Aggregate and minify CSS and JavaScript.</li>
+<li>Serve appropriately sized WebP images and lazy load those off screen.</li>
+<li>Self-host fonts, preload the ones used above the fold and keep families few.</li>
+<li>Avoid third-party scripts you do not need.</li>
+</ul>
+<h2>Server</h2>
+<p>Give PHP OPcache enough memory and, in an immutable container, stop it checking files for changes. Keep the database close to the web server. Add Redis or a proxy cache when measurements show the need, and remember that a proxy must respect the same variations Drupal does.</p>
+<h2>Content habits</h2>
+<p>A page with thirty large images is slow in any system. Give editors image styles that do the right thing and listings that paginate.</p>
+<h2>A simple routine</h2>
+<p>Choose three representative pages: the home page, one article and one listing. Record their weight and response time while signed out, with a warm cache and again straight after clearing it. Repeat after each significant change, such as adding a module or a large block of content. A short table kept in the repository is enough to show a trend.</p><p>When a page is slow, look at it in order. Is the response itself slow, which points at queries or missing caching? Or does it arrive quickly and render slowly, which points at images, fonts and scripts? The two need different work, and mixing them up wastes days. Change one thing at a time and keep the change only if the numbers improve. Performance work without a measurement is decoration, and it often adds complexity that somebody must maintain later.</p>
+<p>Drupal's <a href="https://www.drupal.org/docs/drupal-apis/cache-api">Cache API documentation</a> explains tags and contexts in detail.</p>

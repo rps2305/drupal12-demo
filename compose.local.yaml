@@ -1,0 +1,4 @@
+# Run the production image on this computer: loopback only.
+services:
+  drupal:
+    ports: ["127.0.0.1:${LOCAL_PORT:-8099}:8080"]

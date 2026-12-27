@@ -1,0 +1,22 @@
+uuid: 36f331a1-e34c-46fd-bcc3-77be08db4d91
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mercury_encore
+_core:
+  default_config_hash: aeqlWs7HwctZeZC7ADcbxfqehJzBRfZKmuZz3DsH3_4
+id: mercury_encore_messages
+theme: mercury_encore
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {}

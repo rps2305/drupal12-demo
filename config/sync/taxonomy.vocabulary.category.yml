@@ -1,0 +1,9 @@
+uuid: 678f22e2-609c-4565-940c-4b332dc05299
+langcode: en
+status: true
+dependencies: {}
+name: Category
+vid: category
+description: null
+weight: 0
+new_revision: false
