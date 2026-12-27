@@ -1,6 +1,7 @@
 # Development
 
-See the README for DDEV. Local settings are in `web/sites/default/settings.php`;
+See the README for DDEV. If your DNS does not resolve `*.ddev.site`, the first
+`ddev start` needs your password to add a hosts entry, so run it in a terminal. Local settings are in `web/sites/default/settings.php`;
 personal overrides go in `settings.local.php` (ignored). No production data or
 credentials are needed.
 
