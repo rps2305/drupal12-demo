@@ -17,11 +17,12 @@ network `traefik_web`, resolver `le`) terminates TLS.
 
 ## Access
 
-`ALLOWED_RANGES` in `.env` limits who may connect: LAN `192.168.178.0/24`, VPN
-`100.64.0.0/10` and `83.83.92.56/32`, the home public address, because the router
-presents LAN requests with it (the same rule as Home Assistant on this host).
-**If the provider changes that address, update `.env`** and run
-`docker compose up -d`. Making the site public means widening this range.
+**The site is public** (opened on 2026-12-27): the server's `.env` has
+`ALLOWED_RANGES=0.0.0.0/0,::/0`. The host's Traefik applies CrowdSec, rate
+limiting and security headers to every HTTPS request. To restrict it to home and
+VPN again, set `ALLOWED_RANGES=192.168.178.0/24,100.64.0.0/10,83.83.92.56/32` and
+run `docker compose up -d` (83.83.92.56 is the home public address, which the
+router presents for LAN requests).
 
 Images are labelled so Watchtower leaves them alone. To update, change the tags in
 `Dockerfile` / `compose.yaml` and deploy.

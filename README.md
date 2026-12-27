@@ -2,7 +2,7 @@
 
 One set of content shown in twelve [Mercury Styler](https://www.drupal.org/project/mercury_styler) themes, with Drupal Canvas.
 
-- Production: https://drupal12.thuis.ronaldpunt.nl (home network and VPN only)
+- Production: https://drupal12.thuis.ronaldpunt.nl (public)
 - Local (DDEV): https://drupal12.ddev.site
 - Theme showcase `/theme-showcase`, component library `/components`, login `/user/login`
 
