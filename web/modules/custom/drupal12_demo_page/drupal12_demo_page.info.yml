@@ -1,0 +1,7 @@
+name: 'Drupal 12 Demo Page'
+type: module
+description: 'Main landmark, XML sitemap and structured data for the demo.'
+core_version_requirement: ^12
+package: 'Drupal 12 Demo'
+dependencies:
+  - drupal:node

@@ -1,0 +1,6 @@
+services:
+  drupal12_demo_page.main_landmark:
+    class: Drupal\drupal12_demo_page\EventSubscriber\MainLandmarkSubscriber
+    arguments: ['@router.admin_context', '@current_route_match', '@config.factory']
+    tags:
+      - { name: event_subscriber }

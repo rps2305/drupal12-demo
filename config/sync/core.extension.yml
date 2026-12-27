@@ -10,6 +10,7 @@ module:
   contextual: 0
   datetime: 0
   dblog: 0
+  drupal12_demo_page: 0
   drupal12_theme_showcase: 0
   dynamic_page_cache: 0
   editor: 0

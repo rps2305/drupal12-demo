@@ -26,7 +26,7 @@ $SSH "$DEPLOY_HOST" "set -e; cd '$DIR'
   docker compose up -d --wait db drupal
   if docker compose exec -T drupal dr state:get install_task 2>/dev/null | grep -q done; then
     ./scripts/backup.sh
-    docker compose exec -T drupal dr deploy -y
+    docker compose exec -T drupal dr deploy
   else
     docker compose exec -T drupal ./scripts/install.sh
   fi

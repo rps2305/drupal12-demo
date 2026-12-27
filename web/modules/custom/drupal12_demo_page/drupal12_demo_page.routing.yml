@@ -1,0 +1,6 @@
+drupal12_demo_page.sitemap:
+  path: '/sitemap.xml'
+  defaults:
+    _controller: 'Drupal\drupal12_demo_page\Controller\SitemapController::sitemap'
+  requirements:
+    _access: 'TRUE'

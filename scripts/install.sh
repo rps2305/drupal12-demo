@@ -19,5 +19,6 @@ fi
 dr cache:rebuild -q
 dr php:script ../scripts/create-users.php
 dr php:script ../scripts/seed-content.php
+dr php:script ../scripts/page-meta.php
 dr cache:rebuild -q
 echo "Done."
