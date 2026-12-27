@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Theme build tooling: patched esbuild, lodash, picomatch and source-map-js in all
+  twelve lockfiles.
 - `<main>` landmark on pages rendered by a Canvas page variant.
 - `/sitemap.xml`, WebSite JSON-LD on the front page, and descriptions for the
   Canvas pages.
